@@ -45,7 +45,11 @@ body.sampleLP main{display:block;max-width:1080px}.lpRoom{padding:8px 0;min-widt
 @media(max-width:680px){.lpStats{display:flex;flex-wrap:wrap}.lpStats>div{flex:1 1 29%;padding:10px 4px}.lpHero{padding:20px 14px;gap:18px}.lpDeck{width:36%}.lpTrack .eyebrow{font-size:10px}.lpRoom button,.lpRoom select{padding:9px;font-size:13px}.lpFilters{grid-template-columns:repeat(2,minmax(0,1fr))}.lpFind{grid-column:1/-1}.lpShelf:not(.lpList){grid-template-columns:repeat(2,minmax(0,1fr));gap:15px 12px}.lpTitle{font-size:16px}.lpDeck .lpTitle{font-size:12px}.lpDeck .lpStamp{display:none}.lpHead{gap:9px}.lpInfo summary{min-height:44px}.lpRoom .lpActions{flex-wrap:wrap}}
 .printLP:after{position:relative;display:block}.lpStamp,.lpTitle,.lpArtist{z-index:1}.lpRoom input:not([type=checkbox]),.lpRoom textarea{width:100%}.lpRoom label{display:block}
 .lpRoom .lpCheck,.lpBulk{display:flex;align-items:center;gap:12px;background:var(--panel2);padding:12px 14px;border-radius:12px}.lpCheck small{display:block}.lpCheck input{flex:none}.lpBulk{position:sticky;top:0;z-index:3;background:var(--panel);border:1px solid var(--line)}.lpBulk input{flex:1}.lpBulk button{max-width:45%}.lpDeck{margin-right:5px}.lpRoom .lpSoft:disabled{opacity:.65}
-</style><main><aside id="side"><div class="brand"><span id="brandName">Growth.</span><small>THE SIGNATURE COLLECTION</small></div><button id="collapse" onclick="toggleSide()" aria-label="Toggle sidebar" title="Collapse or expand sidebar">▣</button><nav id="nav" aria-label="Dashboard navigation"></nav></aside><div id="workspace"><header><div class="topContext"><span class="mobileBrand">Growth. · </span><span id="pageContext">Overview</span> / 2027</div><section id="cloud"><b>Cloud synchronization</b><p id="syncstate" role="status">Connecting to Firebase…</p><button id="login" disabled>Sign in with Google</button> <button id="logout" hidden>Sign out</button> <button id="retry" hidden>Retry sync</button> <button id="reloadcloud" hidden>Load cloud records</button> <button id="mergecloud" hidden>Merge local records into cloud</button></section><div class="monogram" aria-hidden="true">G</div></header><div class="toolbar"><label for="month">Viewing month · 2027</label><select id="month"></select></div><div id="mobileNav" aria-label="Mobile navigation"></div><div id="view"></div><p id="status" role="status"></p><footer><span id="owner"></span>2027 PERSONAL GROWTH DASHBOARD · EMERALD SIGNATURE · VERSION 6.4.0 · CLOUD SYNC</footer></div></main><div id="updateNotice" hidden role="status"></div><div id="lastSync" role="status">No confirmed cloud sync this session.</div><script>
+
+.labCard h3{margin:0 0 12px;font:normal 24px Georgia,serif}.labCard small,.labRow small{display:block;margin:6px 0}.labOption,.labRow label{display:flex!important;align-items:flex-start;gap:12px;cursor:pointer;font-weight:500}.labOption{padding:16px;border-radius:14px;background:var(--panel2);margin:12px 0;border:1px solid var(--line)}.labCard input[type=checkbox]{flex-shrink:0;width:20px;height:20px;margin:1px 0}.labRow{display:grid;align-items:center;grid-template-columns:80px 1.2fr 1.5fr .9fr;gap:18px;padding:18px 0;border-top:1px solid var(--line)}.labRow a,.labInfo{color:var(--gold);font-size:14px}.labRow label{padding:5px 0;font-size:14px;margin:0}.labRow .lpTitle{font-size:11px}.labRow .lpStamp{display:none}.labRow .lpArtist{font-size:9px}#scanTitle{scroll-margin-top:12px}.labCard progress{width:100%}.labCard p{font-size:15px}.labInfo{padding:12px;background:var(--panel);border-radius:10px}
+@media(max-width:720px){.labRow{grid-template-columns:70px 1fr;gap:10px}.labRow>div:nth-child(n+3){grid-column:1/-1}.labRow label{min-height:38px;align-items:center}.labCard{padding:14px}.labCard .lpActions{gap:8px}.labOption{padding:12px}}
+
+</style><main><aside id="side"><div class="brand"><span id="brandName">Growth.</span><small>THE SIGNATURE COLLECTION</small></div><button id="collapse" onclick="toggleSide()" aria-label="Toggle sidebar" title="Collapse or expand sidebar">▣</button><nav id="nav" aria-label="Dashboard navigation"></nav></aside><div id="workspace"><header><div class="topContext"><span class="mobileBrand">Growth. · </span><span id="pageContext">Overview</span> / 2027</div><section id="cloud"><b>Cloud synchronization</b><p id="syncstate" role="status">Connecting to Firebase…</p><button id="login" disabled>Sign in with Google</button> <button id="logout" hidden>Sign out</button> <button id="retry" hidden>Retry sync</button> <button id="reloadcloud" hidden>Load cloud records</button> <button id="mergecloud" hidden>Merge local records into cloud</button></section><div class="monogram" aria-hidden="true">G</div></header><div class="toolbar"><label for="month">Viewing month · 2027</label><select id="month"></select></div><div id="mobileNav" aria-label="Mobile navigation"></div><div id="view"></div><p id="status" role="status"></p><footer><span id="owner"></span>2027 PERSONAL GROWTH DASHBOARD · EMERALD SIGNATURE · VERSION 6.5.3 · CLOUD SYNC</footer></div></main><div id="updateNotice" hidden role="status"></div><div id="lastSync" role="status">No confirmed cloud sync this session.</div><script>
 const months=['January','February','March','April','May','June','July','August','September','October','November','December'];const lessons=['Introduction to AI','Machine learning and neural networks','Generative AI and language models','AI platforms and tools','Prompt engineering','AI agents and automation','Personal productivity','Project management and data analysis','Government, privacy and cybersecurity','Hallucinations, bias and deepfakes','AI ethics and governance','Final assessment and personal AI playbook'];const dates=[4,6,8,11,13,15,18,20,22,25,27,29];const project=location.pathname.split('/')[1];const key=project.split('-')[0]+'-growth-2027-v1';let data={books:[],movies:[],steps:[],learning:{},lessons:[],light:false};let tab='Home',m=0,edit=null,adding=false,learnOpen=false;const $=id=>document.getElementById(id);const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));const prefix=()=>`2027-${String(m+1).padStart(2,'0')}`;const inMonth=r=>r.date.startsWith(prefix());const sum=a=>a.reduce((s,r)=>s+Number(r.count),0);function save(){if(!window.lifeAuthorized||sampleRoom)return;try{localStorage.setItem(key,JSON.stringify(data));$('status').textContent='Saved on this browser.';window.cloudSave?.()}catch(e){$('status').textContent='Local saving failed. Export a backup before closing.'}}function weekStart(s){let d=new Date(s+'T12:00:00Z');d.setUTCDate(d.getUTCDate()-(d.getUTCDay()+6)%7);return d.toISOString().slice(0,10)}function weekRows(){let w={};data.steps.filter(inMonth).forEach(r=>{let k=weekStart(r.date);w[k]=sum(data.steps.filter(x=>weekStart(x.date)===k))});return w}function card(name,n,target,sub){return `<div class="card"><b>${icon(({Reading:"Books",Walking:"Steps"})[name]||name)}${name}</b><strong class="big">${n.toLocaleString()} / ${target.toLocaleString()}</strong><progress value="${Math.min(n,target)}" max="${target}"></progress><small>${sub}</small></div>`}function completed(){return Object.values(data.learning).filter(x=>x.complete).length}const icons={"Home": "<rect x=\"3\" y=\"3\" width=\"7\" height=\"7\" rx=\"1\"/><rect x=\"14\" y=\"3\" width=\"7\" height=\"7\" rx=\"1\"/><rect x=\"3\" y=\"14\" width=\"7\" height=\"7\" rx=\"1\"/><rect x=\"14\" y=\"14\" width=\"7\" height=\"7\" rx=\"1\"/>", "Books": "<path d=\"M12 6c-3-3-7-3-10-2v15c4-1 7 0 10 2 3-2 6-3 10-2V4c-3-1-7-1-10 2v15\"/>", "Steps": "<ellipse cx=\"7\" cy=\"7\" rx=\"3\" ry=\"5\" transform=\"rotate(-20 7 7)\"/><ellipse cx=\"17\" cy=\"16\" rx=\"3\" ry=\"5\" transform=\"rotate(20 17 16)\"/>", "Movies": "<rect x=\"3\" y=\"8\" width=\"18\" height=\"13\" rx=\"2\"/><path d=\"m3 8 16-5 2 5M8 6l3 3m3-5 3 3\"/>", "Learning": "<path d=\"m2 9 10-5 10 5-10 5-10-5zm4 2v6c4 3 8 3 12 0v-6m4-2v8\"/>", "Reports": "<path d=\"M4 3v17h17M8 16v-5m5 5V7m5 9V4\"/>", "Settings": "<circle cx=\"12\" cy=\"12\" r=\"4\"/><path d=\"M12 2v3m0 14v3M2 12h3m14 0h3M5 5l2 2m10 10 2 2M5 19l2-2M17 7l2-2\"/>"};icons.PMP='<circle cx="12" cy="9" r="6"/><path d="m8 14-2 8 6-3 6 3-2-8"/>';icons.Growth='<path d="M12 22V11M12 15C4 15 3 10 3 5c6 0 9 3 9 10Zm0-4c0-6 4-9 9-9 0 6-3 9-9 9Z"/>';function icon(t){return `<svg viewBox="0 0 24 24" aria-hidden="true">${icons[t]||icons.Home}</svg>`}function ring(n,t){let p=Math.min(100,Math.round(n/t*100));return `<div class="ring" style="--pct:${p}%"><span>${p}%</span></div>`}function displayStars(r){let n=Number(r);return Number.isInteger(n)&&n>=1&&n<=5?'★'.repeat(n)+'☆'.repeat(5-n):'Not rated'}function starButtons(r){return [1,2,3,4,5].map(i=>`<button type="button" aria-label="${i} stars" aria-pressed="${Number(r)===i}" onclick="setRating('${i}')">${Number(r)>=i?'★':'☆'}</button>`).join('')+`<button type="button" onclick="setRating('Not rated')">Clear rating</button>`}function setRating(r){$('rating').value=r;$('stars').innerHTML=starButtons(r)}const pduCats=['Ways of Working','Power Skills','Business Acumen','Giving Back'];
 function validProfile(p){
  const list=(a,n)=>Array.isArray(a)&&a.length===n&&a.every(x=>Number.isFinite(x)&&x>=0&&x<=60);
@@ -90,7 +94,7 @@ function pmpVisual(){let rows=pduRows(),total=starting()+pduSum(rows);return `<s
 function learningVisual(){return `<section><div class="goalrow"><h2>Annual learning journey</h2>${ring(completed(),goal('learning'))}</div><div class="visualgrid">${months.map((n,i)=>`<button onclick="m=${i};$('month').value=m;render()"><strong>${n}</strong><br>${esc(data.learning[i]?.topic||(i===0?'Artificial Intelligence':'Not selected'))}<br><small>${data.learning[i]?.complete?'Completed':'In progress'}</small></button>`).join('')}</div></section>`}
 function growthVisual(){let e=elite();return `<section><h2>Habit calendar · ${months[m]}</h2>${calendarVisual(d=>{let n=Object.values(e.habits?.[d]||{}).filter(Boolean).length;return n?n+'/5':''})}<h2>Gratitude history</h2><div class="visualgrid">${Object.entries(e.gratitude||{}).filter(([d,v])=>v).sort((a,b)=>b[0].localeCompare(a[0])).map(([d,v])=>`<div class="visualtile"><strong>${esc(d)}</strong><p>${esc(v)}</p></div>`).join('')||'<p>No gratitude entries yet.</p>'}</div><h2>Vision gallery</h2><form onsubmit="event.preventDefault();eliteSet('visionImages',this.elements.urls.value)"><label>Image URLs (HTTPS, one per line)</label><textarea name="urls">${esc(e.visionImages)}</textarea><button>Save vision images</button></form><div class="visualgrid">${String(e.visionImages||'').split('\n').filter(x=>/^https:\/\//i.test(x.trim())).map(x=>`<div class="visualtile"><img src="${esc(x.trim())}" alt="Vision inspiration" loading="lazy" referrerpolicy="no-referrer"></div>`).join('')}</div></section>`}
 function visualEnhance(){let v=$('view');v.classList.toggle('gallery',visualMode[tab]==='gallery');if(['Books','Movies'].includes(tab)){let x=document.createElement('section');x.innerHTML=`<div class="visualhead"><strong>${tab==='Books'?'Bookshelf':'Poster gallery'}</strong><button onclick="visualMode[tab]=visualMode[tab]==='gallery'?'list':'gallery';render()">${visualMode[tab]==='gallery'?'Switch to list':'Switch to gallery'}</button></div>`;v.insertBefore(x,v.firstChild.nextSibling)}if(tab==='Growth'){v.insertAdjacentHTML('beforeend',growthVisual());v.querySelectorAll('.trophy').forEach(t=>{let ok=t.textContent.includes('Unlocked');t.classList.toggle('locked',!ok);t.insertAdjacentHTML('afterbegin',`<div class="medal" aria-hidden="true">${ok?'♛':'◇'}</div>`)})}}
-const BUILD_VERSION='6.4.0';async function checkUpdate(){if(location.protocol!=='https:')return;try{let u=new URL(location.href);u.search='?updateCheck='+Date.now();let r=await fetch(u,{cache:'no-store'});if(!r.ok)return;let html=await r.text(),v=html.match(/VERSION\s+(\d+(?:\.\d+)+)/i)?.[1];if(v&&v!==BUILD_VERSION&&v.localeCompare(BUILD_VERSION,undefined,{numeric:true})>0){let n=$('updateNotice');n.hidden=false;n.textContent='Version '+v+' is available. Finish and save any edits, then refresh this page.'}}catch(e){}}
+const BUILD_VERSION='6.5.3';async function checkUpdate(){if(location.protocol!=='https:')return;try{let u=new URL(location.href);u.search='?updateCheck='+Date.now();let r=await fetch(u,{cache:'no-store'});if(!r.ok)return;let html=await r.text(),v=html.match(/VERSION\s+(\d+(?:\.\d+)+)/i)?.[1];if(v&&v!==BUILD_VERSION&&v.localeCompare(BUILD_VERSION,undefined,{numeric:true})>0){let n=$('updateNotice');n.hidden=false;n.textContent='Version '+v+' is available. Finish and save any edits, then refresh this page.'}}catch(e){}}
 
 let libraryScope='all',libraryQuery='',librarySort='recent';function libraryRows(){let q=libraryQuery.trim().toLowerCase();return data.books.map((r,i)=>({r,i})).filter(x=>(libraryScope==='all'||inMonth(x.r))&&(!q||[x.r.title,x.r.author].some(v=>String(v||'').toLowerCase().includes(q)))).sort((a,b)=>{let x=a.r,y=b.r;return librarySort==='title'?String(x.title||'').localeCompare(String(y.title||'')):librarySort==='author'?String(x.author||'').localeCompare(String(y.author||'')):librarySort==='rating'?(Number(y.rating)||0)-(Number(x.rating)||0)||y.date.localeCompare(x.date):y.date.localeCompare(x.date)})}function librarySearch(v){libraryQuery=v;render();let el=$('librarySearch');el.focus();el.setSelectionRange(v.length,v.length)}function libraryControls(){return `<section><div class="formgrid"><div><label for="libraryScope">View books</label><select id="libraryScope" onchange="libraryScope=this.value;render()"><option value="all" ${libraryScope==='all'?'selected':''}>All Books</option><option value="month" ${libraryScope==='month'?'selected':''}>Selected Month</option></select></div><div><label for="librarySort">Sort books</label><select id="librarySort" onchange="librarySort=this.value;render()">${[['recent','Most recent'],['title','Title A–Z'],['author','Author A–Z'],['rating','Highest rated']].map(([v,l])=>`<option value="${v}" ${librarySort===v?'selected':''}>${l}</option>`).join('')}</select></div><div class="wide"><label for="librarySearch">Search title or author</label><input id="librarySearch" type="search" value="${esc(libraryQuery)}" oninput="librarySearch(this.value)" placeholder="Search your library"></div></div><small>${libraryRows().length} matching books</small></section>`}
 const homeOptions=[['progress','Goal progress'],['focus','Today’s focus'],['actions','Quick actions'],['scripture','Daily scripture'],['monthly','Monthly snapshot']];
@@ -117,7 +121,7 @@ document.body.classList.toggle('privateGate',!ready);
 if(!ready){$('nav').textContent='';$('mobileNav').textContent='';$('pageContext').textContent=locked?'Private dashboard':'Profile setup';document.body.dataset.theme='emerald';document.body.classList.remove('light');delete document.body.dataset.density;
 if(!locked){$('view').innerHTML=profilePanel()+'<section><button onclick="backup()">Export existing records</button></section>';return;}
 $('view').innerHTML='<section><h2>Private dashboard</h2><p>Sign in with Google and wait for verified cloud access.</p></section>';return;}document.body.dataset.page=tab;$('pageContext').textContent=({Home:"Overview",Books:"Digital Library",Movies:"Cinema",Steps:"Wellness",PMP:"PMP Center",Growth:"Growth Studio",Reports:"Insights"})[tab]||tab;document.body.dataset.theme=elite().theme||"emerald";document.body.classList.toggle('light',data.light);signatureNav();let h='';if(['Faith','Vinyl','Rewards','Journal'].includes(tab)){h=lifestyleView()}else if(tab==='Growth'){h=growthView()}else if(tab==='PMP'){h=pmpVisual()+pduView()}else if(tab==='Home'){h=signatureHome()}else if(['Books','Movies','Steps'].includes(tab)){let k=tab.toLowerCase(),r=edit===null?{}:data[k][edit],isStep=k==='steps',rows=k==='books'?libraryRows():k==='movies'?movieRows():data[k].map((r,i)=>({r,i})).filter(x=>inMonth(x.r)).sort((a,b)=>b.r.date.localeCompare(a.r.date)),n=isStep?sum(rows.map(x=>x.r)):k==='books'?data.books.filter(inMonth).length:k==='movies'?data.movies.filter(inMonth).length:rows.length,t=k==='books'?goal('books')/12:goal('movies')/12;h=`<div class="entryhead"><h2>${k==='books'?esc(profile().name)+'’s Digital Library':months[m]+' · '+(k==='movies'?'Cinema journal':'Movement')}</h2><button onclick="adding=!adding;edit=null;render()">${adding?'Close entry':'+ Add '+(isStep?'steps':k==='books'?'a book':'a movie')}</button></div>${k==='books'?`<div class="cards">${card('Books',data.books.length,goal('books'),'Annual reading goal')}${card('Reading',n,goal('books')/12,months[m]+' reading goal')}</div>${libraryControls()}`:k==='movies'?movieControls():walkingVisual()}<section class="goalrow"><div><small>${isStep?'Monthly recorded steps':'Monthly goal'}</small><h2>${n.toLocaleString()}${isStep?' steps':' / '+t}</h2><small>${isStep?'Weekly target: '+goal('steps').toLocaleString()+'':'Completed this month'}</small></div>${isStep?'':ring(n,t)}</section>${adding||edit!==null?`<section><h2>${edit===null?'New entry':'Edit entry'}</h2><form id="entry"><div class="formgrid"><div><label>Date</label><input required name="date" type="date" min="2027-01-01" max="2027-12-31" value="${esc(r.date||prefix()+'-01')}"></div>${isStep?`<div><label>Steps</label><input required name="count" type="number" inputmode="numeric" min="0" step="1" value="${esc(r.count??'')}" placeholder="Daily steps"></div>`:`<div><label>Title</label><input required name="title" placeholder="Title" value="${esc(r.title)}"></div>${k==='books'?`<div class="wide"><label>Author</label><input name="author" placeholder="Author name" value="${esc(r.author)}"></div>`:''}<div class="wide"><label>Your rating</label><input type="hidden" name="rating" id="rating" value="${esc(r.rating||'Not rated')}"><div class="stars" id="stars">${starButtons(r.rating)}</div></div><div class="wide"><label>Optional cover / poster image URL (HTTPS)</label><input name="cover" type="url" value="${esc(r.cover)}"></div><div class="wide"><label>Review / notes</label><textarea name="notes" placeholder="Your thoughts…">${esc(r.notes)}</textarea></div>`}</div><p><button type="submit">${edit===null?'Save entry':'Update entry'}</button> <button type="button" onclick="adding=false;edit=null;render()">Cancel</button></p></form></section>`:''}${isStep?`<section><h2>Weekly progress</h2><small>Monday through Sunday, including recorded days in adjacent months</small>${Object.entries(weekRows()).sort().map(([w,n])=>`<div class="chartrow"><small>${w}</small><div><b>${n.toLocaleString()} / ${goal('steps').toLocaleString()}</b><progress max="${goal('steps')}" value="${Math.min(n,goal('steps'))}"></progress></div></div>`).join('')||'<p>No steps logged.</p>'}</section>`:''}<h2>${isStep?'Daily history':k==='books'?(libraryScope==='all'?'All books':months[m]+' reading history'):'Movie history'}</h2><div class="records">${rows.map(({r,i})=>`<article class="record">${!isStep&&/^https:\/\//i.test(r.cover||'')?`<img class="cover" src="${esc(r.cover)}" alt="" loading="lazy" referrerpolicy="no-referrer">`:`<span class="recordicon">${icon(tab)}</span>`}<div><b>${esc(isStep?Number(r.count).toLocaleString()+' steps':r.title)}</b><p class="muted">${esc(r.author||'')} ${esc(r.date)}</p>${isStep?'':`<p class="gold">${displayStars(r.rating)}</p>`}${r.notes?`<p>${esc(r.notes)}</p>`:''}</div><details><summary aria-label="Entry actions">⋮</summary><button onclick="edit=${i};adding=true;render();$('entry').scrollIntoView({block:'center'})">Edit</button><button onclick="remove('${k}',${i})">Delete</button></details></article>`).join('')||(k==='books'&&libraryQuery?'<div class="empty">No matching books.</div>':'<div class="empty">No entries yet. Tap Add to begin.</div>')}</div>`}else if(tab==='Learning'){let r=data.learning[m]||{};h=learningVisual()+`<h2>${months[m]} learning</h2><section><div class="goalrow"><div><small>Monthly topic</small><h2>${esc(r.topic||(m===0?'Artificial Intelligence':'Not selected'))}</h2></div>${ring(r.complete?1:0,1)}</div><button onclick="learnOpen=!learnOpen;render()">${learnOpen?'Close editor':'Edit learning record'}</button>${learnOpen?`<form id="learn"><label>Topic</label><input required name="topic" value="${esc(r.topic||(m===0?'Artificial Intelligence':''))}"><label>Resources</label><textarea name="resources">${esc(r.resources)}</textarea><label>Takeaways / notes</label><textarea name="notes">${esc(r.notes)}</textarea><label><input type="checkbox" name="complete" ${r.complete?'checked':''}> Topic completed</label><p><button>Save learning record</button></p></form>`:''}</section>`;if(m===0)h+=`<section><h2>AI Learning Academy</h2><p>${data.lessons.length} of 12 lessons complete</p><progress max="12" value="${data.lessons.length}"></progress>${lessons.map((l,i)=>`<label class="lesson"><input type="checkbox" ${data.lessons.includes(i)?'checked':''} onchange="toggleLesson(${i},this.checked)"><span>Jan ${dates[i]}: ${l}</span></label>`).join('')}<p>Final project: Create a personal AI playbook with tools, prompts, use cases and privacy precautions. Ask ChatGPT for full lessons and knowledge checks.</p></section>`}else if(tab==='Reports'){h=insights61()+`<h2>Progress reports</h2><section><label>Report period</label><select id="period" onchange="report()"><option>Selected month</option><option>Selected quarter</option><option>Full year</option><option>Selected week</option></select><label>Week reference date</label><input id="weekdate" type="date" value="${prefix()}-01" onchange="report()"><div id="reportVisual" class="cards"></div><pre id="report"></pre><button onclick="copyReport()">Copy for ChatGPT</button></section>`}else{h=profilePanel()+goalSettings()+signatureSettings()+eliteSettings()+`<h2>Settings and backups</h2><section><button onclick="data.light=!data.light;save();render()">Switch light / dark mode</button><p>Sign in with the same Google account on every device. Changes sync when connected. Export backups regularly. Restoring a backup replaces the current records, including cloud records when signed in.</p><button onclick="backup()">Export backup</button><label>Restore backup (replaces current records)</label><input type="file" accept=".json,application/json" onchange="restore(this)"></section>`}$('view').innerHTML=h;visualEnhance();bindPdu();if($('entry'))$('entry').onsubmit=e=>{e.preventDefault();let k=tab.toLowerCase(),r=Object.fromEntries(new FormData(e.target));if(k==='steps'){r.count=Number(r.count);let i=data.steps.findIndex(x=>x.date===r.date);if(i!==-1&&i!==edit){if(!confirm('Replace steps already logged for this date?'))return;data.steps.splice(i,1);if(edit!==null&&i<edit)edit--}}if(edit===null)data[k].push(r);else data[k][edit]=r;m=Number(r.date.slice(5,7))-1;$('month').value=m;edit=null;adding=false;save();render()};if($('learn'))$('learn').onsubmit=e=>{e.preventDefault();let f=new FormData(e.target);data.learning[m]={topic:f.get('topic'),resources:f.get('resources'),notes:f.get('notes'),complete:f.has('complete')};learnOpen=false;save();render()};if(tab==='Reports')report()}
-function go(t){if(draftDirty&&!confirm("Discard unsaved form edits?"))return;draftDirty=false;lifeEdit=null;lifeHide=false;vinylPreview=null;shelf.open=false;shelf.editing=null;shelf.tag=false;tab=t;edit=null;adding=false;learnOpen=false;render()}function remove(k,i){if(confirm('Delete this entry?')){data[k].splice(i,1);edit=null;save();render()}}function toggleLesson(i,v){data.lessons=v?[...new Set([...data.lessons,i])]:data.lessons.filter(x=>x!==i);save();render()}function report(){let p=$('period').value,ms=p==='Full year'?months.map((_,i)=>i):p==='Selected quarter'?[0,1,2].map(i=>Math.floor(m/3)*3+i):[m];let match=r=>p==='Selected week'?weekStart(r.date)===weekStart($('weekdate').value||prefix()+'-01'):ms.includes(Number(r.date.slice(5,7))-1);let b=data.books.filter(match),v=data.movies.filter(match),s=data.steps.filter(match);$('reportVisual').innerHTML=`<div class="card"><b>Books</b><strong class="big">${b.length}</strong></div><div class="card"><b>Movies</b><strong class="big">${v.length}</strong></div><div class="card"><b>Steps</b><strong class="big">${sum(s).toLocaleString()}</strong><small>${s.length} recorded days</small></div>`;$('report').textContent=`${profile().name}’s 2027 progress | ${p} | ${months[m]}\nBooks: ${b.length}\n${b.map(r=>`${r.date}: ${r.title} by ${r.author||'unknown'} (${r.rating}) ${r.notes}`).join('\n')}\nMovies: ${v.length}\n${v.map(r=>`${r.date}: ${r.title} (${r.rating}) ${r.notes}`).join('\n')}\nSteps: ${sum(s)} across ${s.length} recorded days (unlogged days unknown)\n${s.map(r=>r.date+': '+r.count).join('\n')}\nLearning (monthly records):\n${ms.map(i=>months[i]+': '+JSON.stringify(data.learning[i]||{topic:i===0?'Artificial Intelligence':'Not selected',complete:false})).join('\n')}\nJanuary AI lessons completed: ${data.lessons.map(i=>lessons[i]).join(', ')||'None recorded'}`}
+function go(t){if(lpScan&&!confirm("Leave this review and discard suggestions?"))return;endScan();if(draftDirty&&!confirm("Discard unsaved form edits?"))return;draftDirty=false;lifeEdit=null;lifeHide=false;vinylPreview=null;shelf.open=false;shelf.editing=null;shelf.tag=false;tab=t;edit=null;adding=false;learnOpen=false;render()}function remove(k,i){if(confirm('Delete this entry?')){data[k].splice(i,1);edit=null;save();render()}}function toggleLesson(i,v){data.lessons=v?[...new Set([...data.lessons,i])]:data.lessons.filter(x=>x!==i);save();render()}function report(){let p=$('period').value,ms=p==='Full year'?months.map((_,i)=>i):p==='Selected quarter'?[0,1,2].map(i=>Math.floor(m/3)*3+i):[m];let match=r=>p==='Selected week'?weekStart(r.date)===weekStart($('weekdate').value||prefix()+'-01'):ms.includes(Number(r.date.slice(5,7))-1);let b=data.books.filter(match),v=data.movies.filter(match),s=data.steps.filter(match);$('reportVisual').innerHTML=`<div class="card"><b>Books</b><strong class="big">${b.length}</strong></div><div class="card"><b>Movies</b><strong class="big">${v.length}</strong></div><div class="card"><b>Steps</b><strong class="big">${sum(s).toLocaleString()}</strong><small>${s.length} recorded days</small></div>`;$('report').textContent=`${profile().name}’s 2027 progress | ${p} | ${months[m]}\nBooks: ${b.length}\n${b.map(r=>`${r.date}: ${r.title} by ${r.author||'unknown'} (${r.rating}) ${r.notes}`).join('\n')}\nMovies: ${v.length}\n${v.map(r=>`${r.date}: ${r.title} (${r.rating}) ${r.notes}`).join('\n')}\nSteps: ${sum(s)} across ${s.length} recorded days (unlogged days unknown)\n${s.map(r=>r.date+': '+r.count).join('\n')}\nLearning (monthly records):\n${ms.map(i=>months[i]+': '+JSON.stringify(data.learning[i]||{topic:i===0?'Artificial Intelligence':'Not selected',complete:false})).join('\n')}\nJanuary AI lessons completed: ${data.lessons.map(i=>lessons[i]).join(', ')||'None recorded'}`}
 icons.Faith=icons.Books;icons.Vinyl='<circle cx="12" cy="12" r="10"/><circle cx="12" cy="12" r="3"/>';icons.Rewards='<rect x="3" y="8" width="18" height="13" rx="2"/><path d="M12 8v13M3 12h18M12 8C2 8 5 0 12 8c7-8 10 0 0 0"/>';icons.Journal=icons.Books;
 let draftDirty=false;document.addEventListener("input",e=>{if(e.target.closest("#view form"))draftDirty=true});document.addEventListener("submit",()=>{draftDirty=false});let vinylFilter='',vinylPreview=null,lifeEdit=null,lifeHide=false;
 const lifeRows=k=>Array.isArray(elite()[k])?elite()[k]:[];
@@ -127,7 +131,7 @@ function lifeForm(k,fields){let r=lifeEdit===null?{}:lifeRows(k)[lifeEdit]||{};r
 function lifeSubmit(e,k){e.preventDefault();let r=Object.fromEntries(new FormData(e.target)),rows=lifeRows(k).slice();if(lifeEdit===null)rows.push({...r,id:crypto.randomUUID()});else rows[lifeEdit]={...rows[lifeEdit],...r};lifeEdit=null;lifeSave(k,rows)}
 function lifeList(k,rows=lifeRows(k).map((r,i)=>({r,i}))){return `<div class="records">${rows.map(({r,i})=>`<article class="record"><div><b>${esc(r.title)}</b><p class="muted">${esc([r.artist,r.genre,r.date,r.kind,r.edition].filter(Boolean).join(' · '))}</p>${r.notes?`<p style="white-space:pre-wrap">${esc(r.notes)}</p>`:''}${r.price!==undefined&&r.price!==''?`<p>Purchase cost: $${esc(r.price)}</p>`:''}</div><details><summary>Actions</summary><button onclick="lifeEdit=${i};render()">Edit</button><button onclick="lifeDelete('${k}',${i})">Delete</button></details></article>`).join('')||'<p>No records yet.</p>'}</div>`}
 function csvParse(s){let rows=[],row=[],v='',q=false;s=s.replace(/^\uFEFF/,'');for(let i=0;i<s.length;i++){let c=s[i];if(q){if(c==='"'&&s[i+1]==='"'){v+='"';i++}else if(c==='"')q=false;else v+=c}else if(c==='"'&&!v)q=true;else if(c===','){row.push(v);v=''}else if(c==='\n'||c==='\r'){if(c==='\r'&&s[i+1]==='\n')i++;row.push(v);if(row.some(Boolean))rows.push(row);row=[];v=''}else v+=c}if(q)throw Error('Unclosed CSV quote');row.push(v);if(row.some(Boolean))rows.push(row);return rows}
-async function vinylImport(el){const session=window.privateSession;try{let file=el.files[0];if(file?.name?.toLowerCase().endsWith('.zip'))throw Error('Extract the ZIP folder and choose the CSV inside.');if(!file||file.size>2000000)throw Error('Choose a CSV under 2 MB');let [head,...rows]=csvParse(await file.text());if(!el.isConnected||!window.lifeAuthorized||session!==window.privateSession)return;let keys=head.map(x=>x.trim().toLowerCase());if(!keys.includes('release_id')||!keys.includes('title')||!keys.includes('artist'))throw Error('Expected Discogs collection CSV with release_id, Artist and Title');let counts={},existing=lifeRows('vinyl'),out=existing.slice(),added=0;for(let cells of rows){let r=Object.fromEntries(keys.map((k,i)=>[k,cells[i]||'']));if(!r.release_id||!r.title)continue;let n=counts[r.release_id]=(counts[r.release_id]||0)+1;let id='discogs:'+r.release_id+':'+n;if(out.some(x=>x.id===id))continue;out.push({id,title:r.title,artist:r.artist,edition:[r.label,r['catalog#'],r.format,r.released].filter(Boolean).join(' · '),date:r['date added']?.slice(0,10)||'',price:'',notes:'',genre:r.genre||r.genres||''});added++}vinylPreview={out,added};render()}catch(e){alert(e.message)}}
+async function vinylImport(el){const session=window.privateSession;try{let file=el.files[0];if(file?.name?.toLowerCase().endsWith('.zip'))throw Error('Extract the ZIP folder and choose the CSV inside.');if(!file||file.size>2000000)throw Error('Choose a CSV under 2 MB');let [head,...rows]=csvParse(await file.text());if(!el.isConnected||!window.lifeAuthorized||session!==window.privateSession)return;let keys=head.map(x=>x.trim().toLowerCase());if(!keys.includes('release_id')||!keys.includes('title')||!keys.includes('artist'))throw Error('Expected Discogs collection CSV with release_id, Artist and Title');let counts={},existing=lifeRows('vinyl'),out=existing.slice(),added=0;for(let cells of rows){let r=Object.fromEntries(keys.map((k,i)=>[k,cells[i]||'']));if(!r.release_id||!r.title)continue;let n=counts[r.release_id]=(counts[r.release_id]||0)+1;let id='discogs:'+r.release_id+':'+n;if(out.some(x=>x.id===id))continue;out.push({id,title:r.title,artist:r.artist,edition:[r.label,r['catalog#'],r.format,r.released].filter(Boolean).join(' · '),date:r['date added']?.slice(0,10)||'',price:'',notes:'',genre:r.genre||r.genres||r.collectionfolder||'',pressingYear:lpYear(r.released)});added++}vinylPreview={out,added};render()}catch(e){alert(e.message)}}
 const freshShelf=()=>({kind:'vinyl',view:'grid',sort:'artist',query:'',genre:'',copies:false,spin:null,editing:null,open:false});
 let shelf=freshShelf(), sampleRoom=false;
 const normLP=s=>String(s??'').trim().toLocaleLowerCase().replace(/\s+/g,' ');
@@ -146,7 +150,7 @@ function lpModel(){
  });
  const q=normLP(shelf.query),matches=rows.map((r,i)=>({r,i,n:groups.get(groupLP(r))})).filter(({r,n})=>
  (!shelf.copies||n>1)&&(!shelf.genre||(shelf.genre==='*'?!genresLP(r).length:genresLP(r).some(x=>normLP(x)===shelf.genre)))&&
- normLP([r.title,r.artist,r.genre,r.edition,r.notes].join(' ')).includes(q));
+ normLP([r.title,r.artist,r.genre,r.edition,r.year,r.pressingYear,r.notes].join(' ')).includes(q));
  matches.sort(({r:a},{r:b})=>(shelf.sort==='date'?compareLP(b.date,a.date):shelf.sort==='value'?(Number(b.value)||0)-(Number(a.value)||0):compareLP(a[shelf.sort],b[shelf.sort]))||compareLP(a.artist,b.artist)||compareLP(a.title,b.title));
  return {rows,artists,genres,cost,value,matches,dupes:[...groups.values()].filter(n=>n>1).length}
 }
@@ -199,7 +203,7 @@ async function saveLP(e){
  e.preventDefault();const f=e.target,session=window.privateSession,kind=shelf.kind,i=shelf.editing;
  const rows=lifeRows(kind).slice(),existing=rows[i],fd=new FormData(f),file=f.elements.artFile.files[0];
  const r={...existing,id:existing?.id||(crypto.randomUUID?.()||Array.from(crypto.getRandomValues(new Uint32Array(4))).join('.'))};
- for(const k of ['title','artist','genre','edition','date','price','value','notes'])if(fd.has(k))r[k]=String(fd.get(k)).trim();
+ for(const k of ['title','artist','genre','year','pressingYear','edition','date','price','value','notes'])if(fd.has(k))r[k]=String(fd.get(k)).trim();
  if(!r.title){alert('Enter an album title.');return}
  f.querySelector('button[type=submit]').disabled=true;
  try{
@@ -216,7 +220,7 @@ function lpEditor(){
  const input=(k,l,type='text',x='')=>`<label>${l}<input name="${k}" type="${type}" ${x} value="${esc(r[k]??'')}"></label>`;
  return `<section><h2>${shelf.editing===null?'Add':'Edit'} ${owned?'album':'wishlist item'}</h2><form id="lpEditForm" onsubmit="saveLP(event)"><div class="formgrid">
  ${input('title','Album','text','required')}${input('artist','Artist')}${input('genre','Genres, separated by commas','text','list="genresLP"')}<datalist id="genresLP">${[...new Set(['Gospel','Jazz','R&B','Rap','Soul','Reggae',...lpModel().genres.values()])].map(x=>'<option value="'+esc(x)+'"></option>').join('')}</datalist>
- ${owned?input('edition','Pressing / edition')+input('date','Purchase or Discogs date added','date')+input('price','Purchase price ($)','number','min="0" step="any"')+input('value','Estimated value ($)','number','min="0" step="any"'):''}
+ ${owned?input('year','Original album year','number','min="1900" max="2100"')+input('pressingYear','Pressing year','number','min="1900" max="2100"')+input('edition','Pressing / edition')+input('date','Purchase or Discogs date added','date')+input('price','Purchase price ($)','number','min="0" step="any"')+input('value','Estimated value ($)','number','min="0" step="any"'):''}
  <label>Album cover<input name="artFile" type="file" accept="image/jpeg,image/png,image/webp"></label></div>
  <small>A small square copy is saved with the record and included in backups.</small>
  ${r.art?'<label><input type="checkbox" name="clearArt"> Remove artwork</label>':''}
@@ -240,7 +244,383 @@ function batchLP(matches){
  ${untagged.map(({r,i})=>`<label class="lpCheck"><input class="lpPick" value="${i}" type="checkbox" onchange="draftDirty=true"><span>${esc(r.title)}<small>${esc([r.artist,r.edition].filter(Boolean).join(' · '))}</small></span></label>`).join('')}</div>`
 }
 
+
+let lpScan=null;
+const lpYear=v=>{const y=String(v||'').match(/^(19\d{2}|20\d{2})(?:$|-)/)?.[1];return y&&+y<=new Date().getFullYear()+1?y:''};
+const pressYear=r=>lpYear(r.pressingYear)||lpYear(String(r.edition||'').split(' · ').pop().trim());
+const discId=r=>/^discogs:(\d+):\d+$/.exec(String(r.id))?.[1]||'';
+const lpPlain=s=>normLP(s).normalize('NFKD').replace(/[\u0300-\u036f]/g,'').replace(/&/g,'and').replace(/[^\p{L}\p{N}]/gu,'');
+const cleanArtist=s=>String(s||'').replace(/\s+\(\d+\)$/,'').trim();
+const lookupKey=r=>[lpPlain(cleanArtist(r.artist)),lpPlain(r.title)].join('|');
+const vinylGenres={'contemporary r&b':'R&B','rhythm and blues':'R&B','r&b':'R&B','hip hop':'Rap','hip-hop':'Rap','hip hop music':'Rap','rap':'Rap','neo soul':'Neo Soul','neo-soul':'Neo Soul','reggae':'Reggae','jazz':'Jazz','gospel':'Gospel','soul':'Soul','funk':'Funk','pop':'Pop','rock':'Rock','disco':'Disco','blues':'Blues','country':'Country','electronic':'Electronic','classical':'Classical','latin':'Latin','dancehall':'Dancehall','afrobeats':'Afrobeats','house':'House','smooth jazz':'Smooth Jazz','trap':'Trap'};
+function bestGenres(items,verified=false){
+ const names=(items||[]).slice().filter(x=>x&&x.name&&Number(x.count??1)>0).sort((a,b)=>b.count-a.count).map(t=>vinylGenres[normLP(t.name)]||(verified?String(t.name).slice(0,45).replace(/\b\w/g,c=>c.toUpperCase()):'')).filter(Boolean);
+ return [...new Set(names)].slice(0,2).join(', ')
+}
+function matchGroup(list,r){
+ const hits=list.filter(g=>/^[0-9a-f]{8}-(?:[0-9a-f]{4}-){3}[0-9a-f]{12}$/i.test(g.id)&&lpPlain(g.title)===lpPlain(r.title)&&
+ ['album','ep','single'].includes(normLP(g['primary-type']))&&
+ ['name','artist'].some(k=>lpPlain((g['artist-credit']||[]).map(a=>(k==='name'?a.name:a.artist?.name)+(a.joinphrase||'')).join(''))===lpPlain(cleanArtist(r.artist))));
+ const format=normLP(r.edition);
+ const type=/\bep\b/.test(format)?'ep':/\bsingle\b/.test(format)?'single':/\b(album|lp)\b/.test(format)?'album':'';
+ const pool=type?hits.filter(g=>normLP(g['primary-type'])===type):hits;
+ return pool.length===1?pool[0]:null
+}
+function endScan(){
+ const s=lpScan;lpScan=null;if(!s)return;
+ s.stop=true;for(const c of s.controllers)c.abort();clearTimeout(s.expiry)
+}
+function scanCurrent(s){return lpScan===s&&(sampleRoom||window.lifeAuthorized&&window.privateSession===s.session&&tab==='Vinyl')&&lifeRows('vinyl')===s.base}
+function openScan(){if(privateVinylPreview)return;
+ endScan();
+ const base=lifeRows('vinyl');
+ lpScan={session:window.privateSession,base,controllers:new Set(),items:lpModel().matches.map(({r,i})=>({r,i,id:discId(r),patch:{},skip:{}})),phase:'setup',stop:false};
+ redrawLP();$('scanTitle')?.scrollIntoView?.({block:'start'})
+}
+function closeScan(){endScan();redrawLP()}
+function stopScan(){if(!lpScan)return;lpScan.stop=true;lpScan.controllers.forEach(c=>c.abort());if($('lpStop'))$('lpStop').disabled=true}
+const waitLP=ms=>new Promise(resolve=>setTimeout(resolve,ms));
+const nextLP={music:0,market:0,art:0};
+async function requestLP(s,source,url){
+ try{return await fetchLPOnce(s,source,url)}
+ catch(e){
+ if(e.status!==503||source!=='music'||s.stop||!scanCurrent(s)||s.off.music)throw e;
+ const delay=Math.max(6000,e.delay||0);
+ nextLP.music=Date.now()+delay;
+ if(delay>30000){s.off.music=true;throw e}
+ const label=$(s.trial?'service0':'lpProgressText');
+ if(label)label.textContent='MusicBrainz busy. Retrying once in '+Math.ceil(delay/1000)+' seconds…';
+ try{return await fetchLPOnce(s,source,url)}
+ catch(err){
+ if(err.status===503){s.off.music=true;nextLP.music=Date.now()+Math.max(60000,err.delay||0)}
+ throw err
+ }
+ }
+}
+async function fetchLPOnce(s,source,url){
+ const gap={music:1200,market:3000,art:1150}[source];
+ while(Date.now()<nextLP[source]&&!s.stop)await waitLP(Math.min(300,nextLP[source]-Date.now()));
+ if(!scanCurrent(s)||s.stop||s.off[source])throw Error('Stopped');
+ nextLP[source]=Date.now()+gap;
+ const c=new AbortController();s.controllers.add(c);const timer=setTimeout(()=>c.abort(),14000);
+ try{
+ const res=await fetch(url,{credentials:'omit',referrerPolicy:'no-referrer',signal:c.signal,cache:'no-store'});
+ if(res.status===404){s.fail[source]=0;return null}
+ if(source==='music'&&res.status===503){
+ const h=res.headers?.get('Retry-After');
+ const delay=!h?0:/^\d+$/.test(h)?Number(h)*1000:Math.max(0,Date.parse(h)-Date.now());
+ throw Object.assign(Error('MusicBrainz busy'),{status:503,delay})
+ }
+ if([401,403,429].includes(res.status)){s.off[source]=true;nextLP[source]=Date.now()+Math.max(60000,1000*(Number(res.headers.get('Retry-After'))||0));throw Object.assign(Error('Source paused'),{status:res.status})}
+ if(!res.ok)throw Object.assign(Error('Lookup failed'),{status:res.status});
+ const result=source==='art'?await res.blob():await res.json();s.fail[source]=0;return result
+ }catch(e){if(!(source==='music'&&e.status===503)&&!s.stop&&(s.fail[source]=(s.fail[source]||0)+1)>=3)s.off[source]=true;throw e}
+ finally{clearTimeout(timer);s.controllers.delete(c)}
+}
+async function findMusic(s,r){
+ const query='releasegroup:"'+String(r.title).replace(/["\\]/g,' ')+'" AND artist:"'+cleanArtist(r.artist).replace(/["\\]/g,' ')+'"';
+ const root='https://musicbrainz.org/ws/2/release-group/';
+ const result=await requestLP(s,'music',root+'?fmt=json&limit=10&query='+encodeURIComponent(query));
+ const g=matchGroup(result?.['release-groups']||[],r);
+ if(!g)return {};
+ const info={mbid:g.id,year:lpYear(g['first-release-date']),genre:bestGenres(g.tags)};
+ if(!info.genre&&!s.stop&&!s.trial){
+ try{const full=await requestLP(s,'music',root+g.id+'?inc=genres+artists&fmt=json');
+ info.genre=bestGenres(full?.genres,true);
+ if(!info.genre){
+ const artist=full?.['artist-credit']?.[0]?.artist;
+ info.genre=bestGenres(artist?.genres,true);
+ if(!info.genre&&/^[a-f0-9-]{36}$/i.test(artist?.id)&&!s.stop){
+ if(!s.artists.has(artist.id)){
+ const a=await requestLP(s,'music','https://musicbrainz.org/ws/2/artist/'+artist.id+'?inc=genres&fmt=json');
+ s.artists.set(artist.id,bestGenres(a?.genres,true))
+ }
+ info.genre=s.artists.get(artist.id)
+ }
+ info.artistGuess=!!info.genre
+ }
+ }catch{}
+ }
+ return info
+}
+async function findArt(s,id){
+ const blob=await requestLP(s,'art','https://coverartarchive.org/release-group/'+id+'/front-250');
+ if(blob&&scanCurrent(s)&&!s.stop)return await artLP(blob)
+}
+
+async function findValue(s,id){
+ if(!/^\d+$/.test(id))return null;
+ const x=await requestLP(s,'market','https://api.discogs.com/releases/'+id+'?curr_abbr=USD');
+ if(!x||String(x.id)!==id||x.blocked_from_sale||!(Number(x.num_for_sale)>0))return null;
+ const p=x.lowest_price;
+ if(x.currency&&x.currency!=='USD')return null;
+ const v=typeof p==='number'?p:p?.currency==='USD'?Number(p.value):null;
+ return Number.isFinite(v)&&v>0?v:null
+}
+function applyInfo(t,info){
+ if(!t.r.year&&info.year&&(!pressYear(t.r)||+info.year<=+pressYear(t.r)))t.patch.year=info.year;
+ if(!genresLP(t.r).length&&info.genre){t.patch.genre=info.genre;t.guess=info.artistGuess;if(t.guess)t.skip.genre=true}
+ if(!t.r.art&&info.art)t.patch.art=info.art;
+ t.mbid=info.mbid
+}
+async function runMusic(s){
+ const found=new Map(),covers=new Map();
+ for(const t of s.items){
+ if(s.stop||!scanCurrent(s))return;
+ const r=t.r,k=lookupKey(r)+'|'+normLP(r.edition);
+ if(s.music&&r.title&&r.artist&&(!r.year||!genresLP(r).length||(s.art&&!r.art))){
+ if(!found.has(k)&&!s.off.music){
+ try{found.set(k,await findMusic(s,r))}catch{t.error=true}
+ }
+ const info=found.get(k);
+ if(info?.mbid){
+ applyInfo(t,info);
+ if(s.art&&!r.art&&!s.off.art&&!s.stop){
+ if(!covers.has(info.mbid))try{covers.set(info.mbid,await findArt(s,info.mbid))}catch{t.artError=true}
+ if(covers.get(info.mbid))t.patch.art=covers.get(info.mbid)
+ }
+ }
+ }
+ s.m++;scanProgress(s)
+ }
+}
+async function runMarket(s){
+ const seen=new Map();
+ for(const t of s.items){
+ if(s.stop||!scanCurrent(s))return;
+ if(t.id&&!s.off.market){
+ if(!seen.has(t.id))try{seen.set(t.id,await findValue(s,t.id))}catch{t.quoteError=true}
+ t.quote=seen.get(t.id)
+ }
+ s.d++;scanProgress(s)
+ }
+}
+function scanProgress(s){
+ if(!scanCurrent(s)||!$('lpProgress'))return;
+ const total=s.items.length*((s.music?1:0)+(s.market?1:0))||1;
+ $('lpProgress').value=(s.m+s.d)/total;
+ $('lpProgressText').textContent=[s.music?'Albums '+s.m+' / '+s.items.length:'',s.market?'Prices '+s.d+' / '+s.items.length:'',s.items.filter(t=>t.patch.art).length+' covers found'].filter(Boolean).join(' · ')
+}
+async function startScan(){
+ const s=lpScan;if(!s||!scanCurrent(s)||s.phase!=='setup')return;
+ if(s.trial){$('trialOut').textContent='Please wait for the connection check to finish.';return} s.music=$('scanMusic').checked;s.art=s.music&&$('scanArt').checked;s.market=$('scanMarket').checked;
+ s.phase='running';s.m=s.d=0;s.off={};s.fail={};s.artists=new Map();s.started=Date.now();
+ for(const t of s.items){const p=pressYear(t.r);if(p&&!t.r.pressingYear)t.patch.pressingYear=p}
+ redrawLP();
+ if(sampleRoom){
+ for(const [j,t] of s.items.entries()){
+ if(s.music)applyInfo(t,{year:String(1990+j),genre:'Rap',art:s.art?demoArtLP(j):null});
+ if(s.market)t.quote=12+j;
+ }
+ }else await Promise.all([s.music&&runMusic(s),s.market&&runMarket(s)]);
+ if(!scanCurrent(s))return;
+ s.phase='review';s.expiry=setTimeout(()=>expireQuotes(s),Math.max(0,s.started+5*3600000-Date.now()));
+ redrawLP();updateScanCount()
+}
+function expireQuotes(s){
+ if(s!==lpScan)return;
+ for(const t of s.items)delete t.quote;
+ s.expired=true;if(scanCurrent(s))redrawLP()
+}
+function scanRows(s){
+ const next=s.base.slice();
+ for(const t of s.items){
+ const patch=Object.fromEntries(Object.entries(t.patch).filter(([k])=>!t.skip[k]));
+ if(Object.keys(patch).length)next[t.i]={...t.r,...patch}
+ }
+ return next
+}
+function saveScan(){
+ const s=lpScan;if(!s||!scanCurrent(s)||s.phase!=='review')return;
+ if(!sampleRoom&&window.lpSyncBlocked?.()){alert('Wait for sync or resolve the cloud conflict before applying changes.');return}
+ const rows=scanRows(s),n=rows.filter((r,i)=>r!==s.base[i]).length;
+ if(!n){alert('Select at least one detail to save.');return}
+ if(new Blob([JSON.stringify({...data,elite:{...elite(),vinyl:rows}})]).size>650000){alert('Storage limit reached. Uncheck Covers to save the text first, then try fewer covers.');return}
+ if(!confirm('Apply selected details to '+n+' records? Existing fields will stay in place. Listing prices are for reference only.'))return;
+ endScan();shelf={...freshShelf(),view:shelf.view,sort:shelf.sort};lpWrite(rows)
+}
+
+
+const scanFields={genre:'Genre',year:'Original year',pressingYear:'Pressing year',art:'Cover'};
+function chooseScan(k,checked){
+ for(const t of lpScan.items)if(k in t.patch&&!(k==='genre'&&checked&&t.guess))t.skip[k]=!checked;
+ redrawLP()
+}
+function scanPanel(s){
+ const size=s.items.length;
+ const head=`<div class="lpHead" id="scanTitle"><div><div class="eyebrow">VINYL LIBRARY · ${size} RECORDS</div><h2>Complete album details</h2></div><button class="lpSoft" onclick="closeScan()">Back to shelf</button></div>
+ ${sampleRoom?'<p class="labInfo">Offline demo · Suggestions and prices are simulated. Refresh to reset.</p>':''}`;
+ const notice=`<small>This application uses Discogs’ API but is not affiliated with, sponsored or endorsed by Discogs. ‘Discogs’ is a trademark of Zink Media, LLC.</small>`;
+ const intro=`<section class="labCard"><h3>Choose what to look up</h3>
+ <p>Pressing years come from the Discogs edition already on your shelf. Leave both online searches off to use only those dates.</p>
+ <label class="labOption"><input type="checkbox" id="scanMusic" ${sampleRoom?'checked':''} onchange="$('scanArt').disabled=!this.checked;if(!this.checked)$('scanArt').checked=false"><span>Album genres and original years<small>Send artist names and album titles to MusicBrainz. Ambiguous matches are skipped.</small></span></label>
+ <label class="labOption"><input id="scanArt" type="checkbox" ${sampleRoom?'checked':''} ${sampleRoom?'':'disabled'}><span>Album covers<small>Use MusicBrainz album IDs to request images from Cover Art Archive and its image hosts. The artwork may differ from your pressing.</small></span></label>
+ <label class="labOption"><input id="scanMarket" type="checkbox" ${sampleRoom?'checked':''}><span>Live collection estimate<small>Send release IDs to Discogs to check the lowest current USD asking prices. Quotes stay on this screen.</small></span></label>
+ <p>Online services can see your IP address and browser origin. Your account details, notes, backups and purchase prices stay out of lookup requests.</p>
+ <button onclick="startScan()" ${size?'':'disabled'}>${sampleRoom?'Preview suggestions':'Start selected checks'}</button>
+ <p>Keep this screen open. Allow about 7 to 12 minutes for 130 records, depending on service availability. Review before saving.</p>${notice}</section>`;
+ if(s.phase==='setup')return head+intro+(sampleRoom?`<section class="labCard"><h3>Optional connection check</h3><p>Run three independent checks with public examples. MusicBrainz and Cover Art Archive will look up Kate Bush’s Hounds of Love. Discogs will check public release 249504 for a listing price. These sites can see your IP address. Your library stays offline.</p><button id="trialBtn" class="lpSoft" onclick="trialLP()">Test live sources</button><p id="trialOut" role="status"></p></section>`:'');
+ if(s.phase==='running')return head+`<section class="labCard"><h3>Looking up your collection</h3><progress id="lpProgress" value="0" max="1"></progress><p role="status" id="lpProgressText">Starting checks…</p><button id="lpStop" onclick="stopScan()">Stop and review</button><p>Back to shelf discards these results.</p></section>`;
+ const quoted=s.items.filter(t=>t.quote>0),total=quoted.reduce((a,t)=>a+t.quote,0);
+ const proposals=s.items.filter(t=>Object.keys(t.patch).length).length;
+ const warnings=Object.keys(s.off).map(k=>({music:'MusicBrainz',market:'Discogs',art:'Cover Art Archive'})[k]).join(', ');
+ const stats=s.market?`<section class="labCard"><div class="eyebrow">${sampleRoom?'SAMPLE':'LIVE'} LISTING ESTIMATE</div><h2>${quoted.length?cashLP(total):'No prices available'}</h2>
+ <b>${quoted.length} of ${size} copies priced</b><p>${s.expired?'Quotes expired. Run another check to refresh.':'Lowest asking price for each matched pressing. Excludes unpriced records, shipping and taxes. Condition varies. Actual sale prices may differ.'}</p>
+ <small>Checked ${new Date(s.started).toLocaleString()} · Individual Discogs links below. Closing this review clears the prices.</small>${sampleRoom?'':notice}</section>`:'';
+ const controls=Object.entries(scanFields).map(([key,label])=>{
+ const n=s.items.filter(t=>key in t.patch).length,checked=s.items.filter(t=>key in t.patch&&!t.skip[key]).length;
+ return n?`<button class="lpSoft" data-field="${key}" onclick="chooseScan('${key}',${checked===0})">${checked?'Clear':'Select'} ${label.toLowerCase()} (${checked}/${n})</button>`:''
+ }).join('');
+ const rows=s.items.map((t,j)=>{
+ const r=t.r,p=t.patch;
+ const field=k=>p[k]?`<label><input type="checkbox" ${t.skip[k]?'':'checked'} onchange="lpScan.items[${j}].skip['${k}']=!this.checked;updateScanCount()">${scanFields[k]} ${k==='art'?'':esc(p[k])}${k==='genre'&&t.guess?' (artist suggestion)':''}</label>`:'';
+ return `<article class="labRow"><div>${jacket(p.art?{...r,art:p.art}:r)}</div><div><strong>${esc(r.title)}</strong><small>${esc(r.artist)}</small>
+ ${t.mbid?`<a href="https://musicbrainz.org/release-group/${t.mbid}" target="_blank" rel="noreferrer">MusicBrainz</a>`:''}
+ ${s.music&&!p.art&&!r.art&&s.art?'<small>No cover found</small>':''}</div>
+ <div>${Object.keys(scanFields).map(field).join('')||'<small>No new details</small>'}</div>
+ ${s.market?`<div><b>${t.quote?cashLP(t.quote):'Unpriced'}</b>${t.id&&!sampleRoom?`<small><a href="https://www.discogs.com/release/${t.id}" target="_blank" rel="noreferrer">Data provided by Discogs.</a></small>`:''}</div>`:''}</article>`
+ }).join('');
+ return head+stats+`<section class="labCard"><h3>${proposals} records with suggestions</h3>
+ ${s.stop?'<p>Stopped early. Unfinished records may have no suggestions.</p>':''}
+ ${warnings?`<p role="alert">${warnings} paused after a service or browser error. Retry later for missing details.</p>`:''}
+ ${s.localDetails?`<p>${size} matching records · ${s.ignored} CSV rows skipped. Only empty genres and pressing years can change. No new records will be created. Clear a check to skip that field.</p>`:'<p>Review each selected field. Existing entries are preserved. Prices are excluded from saved fields. Covers save as small thumbnails. Artist suggestions require individual selection.</p>'}
+ <div class="lpActions" id="labControls">${controls}</div>
+ <div class="lpHead"><button onclick="saveScan()" ${proposals?'':'disabled'}>Apply selected details</button><button class="lpSoft" onclick="closeScan()">Discard and return</button></div>
+ <small id="labCount" role="status"></small>${rows}</section>`
+}
+function updateScanCount(){
+ const s=lpScan;
+ if(!s||!$('labCount'))return;
+ const selected=scanRows(s).filter((r,i)=>s.base[i]!==r).length;
+ $('labCount').textContent=selected+' records selected';
+ document.querySelectorAll('#labControls button').forEach(btn=>{
+ const key=btn.dataset.field,n=s.items.filter(t=>key in t.patch).length,m=s.items.filter(t=>key in t.patch&&!t.skip[key]).length;
+ btn.textContent=(m?'Clear':'Select')+' '+scanFields[key].toLowerCase()+' ('+m+'/'+n+')';
+ btn.onclick=()=>chooseScan(key,!m)
+ })
+}
+
+
+function demoArtLP(j){
+ const c=document.createElement('canvas');c.width=c.height=128;
+ const x=c.getContext('2d');
+ x.fillStyle=['#172c34','#391531','#28385a','#402117'][j%4];x.fillRect(0,0,128,128);
+ x.fillStyle=['#db9964','#d28da0','#79b8a4','#e5bc80'][j%4];x.beginPath();x.arc(64,60,41,0,Math.PI*2);x.fill();
+ for(let i=0;i<7;i++){x.fillStyle='#151821';x.fillRect(0,64+i*7,128,2+i*.6)}
+ x.fillStyle='#fff0d6';x.font='11px Georgia';x.fillText('Studio No. '+(j+1),9,119);return c.toDataURL('image/webp',.65)
+}
+
+
+
+function sourceIssue(e){
+ if(e.status===401)return 'Authentication required (HTTP 401). This check will stay off. No credentials needed here.';
+ if(e.status===503)return 'Service busy (HTTP 503). Try again later.';
+ if(e.status===429)return 'Rate limited (HTTP 429). Please wait before retrying.';
+ if(e.status)return 'Service returned HTTP '+e.status+'.';
+ if(e.name==='AbortError')return 'Timed out after 14 seconds.';
+ if(e.name==='SyntaxError')return 'The response was not readable JSON.';
+ if(e.name==='TypeError')return 'No readable response. Browser or network restrictions are possible.';
+ return 'Could not process the response.'
+}
+async function trialLP(){
+ const s=lpScan;if(!sampleRoom||!s||s.trial)return;
+ s.trial=true;s.off={};s.fail={};s.artists=new Map();
+ const btn=$('trialBtn'),panel=$('trialOut');
+ btn.disabled=true;
+ const id='017f2a37-a78f-3578-9611-fa40408e5d90';
+ panel.innerHTML=['MusicBrainz','Cover Art Archive','Discogs'].map((name,i)=>`<span style="display:block;margin:10px 0"><b>${name}</b> · <span id="service${i}">Checking…</span></span>`).join('')+'<small>No collection data is sent or changed.</small>';
+ function show(i,msg){if(scanCurrent(s)&&panel.isConnected)$('service'+i).textContent=msg}
+ async function test(i,fn){
+ if(nextLP[['music','art','market'][i]]-Date.now()>5000){show(i,'Paused by the service. Try again in a minute.');return}
+ try{await fn()}catch(e){show(i,sourceIssue(e))}
+ }
+ await Promise.all([
+ test(0,async()=>{
+ const r=await findMusic(s,{artist:'Kate Bush',title:'Hounds of Love',edition:'LP, Album'});
+ if(r.mbid===id){show(0,'Matched Hounds of Love'+(r.year?' ('+r.year+')':'')+'.');return}
+ const g=await requestLP(s,'music','https://musicbrainz.org/ws/2/release-group/'+id+'?fmt=json');
+ show(0,g?.id===id?'Connected. Direct album lookup worked. Search was inconclusive.':'Connected. The sample album could not be confirmed.')
+ }),
+ test(1,async()=>{
+ const thumb=await findArt(s,id);
+ show(1,thumb?'Cover downloaded and resized.':'No cover available for the sample album.');
+ if(thumb&&scanCurrent(s)&&panel.isConnected){const image=document.createElement('img');image.src=thumb;image.alt='Sample album cover';image.style.cssText='display:block;width:68px;margin:8px 0;border-radius:5px';$('service1').appendChild(image)}
+ }),
+ test(2,async()=>{
+ try{
+ const value=await findValue(s,'249504');
+ show(2,value?'USD listing available via release lookup.':'Release check completed. No usable USD price for this example.')
+ }catch(e){show(2,sourceIssue(e))}
+ })
+ ]);
+ if(!scanCurrent(s))return;
+ s.trial=false;btn.disabled=false
+}
+
+let privateVinylPreview=false;
+function parseVinylDetails(text){
+ const [header,...rows]=csvParse(text);
+ const keys=(header||[]).map(k=>normLP(k));
+ if(!['release_id','artist','title'].every(k=>keys.includes(k))||!keys.some(k=>['collectionfolder','genre'].includes(k)))throw Error('Choose your Discogs collection CSV or the private vinyl detail CSV.');
+ const byId=new Map(),ambiguous=new Set();
+ for(const cells of rows){
+ const field=k=>String(cells[keys.indexOf(k)]||'').trim();
+ const id=field('release_id'),artist=field('artist'),title=field('title'),genre=field('genre')||field('collectionfolder'),pressingYear=lpYear(field('released'));
+ if(!/^\d+$/.test(id)||!artist||!title)continue;
+ if(byId.has(id)){ambiguous.add(id);continue}
+ byId.set(id,{id:'discogs:'+id+':1',artist,title,genre,pressingYear})
+ }
+ for(const id of ambiguous)byId.delete(id);
+ if(!byId.size)throw Error('No unique Discogs releases found. Existing records are unchanged.');
+ return {byId,ignored:rows.length-byId.size}
+}
+function planVinylDetails(parsed,base){
+ const items=[],seen=new Set();
+ for(const [i,r] of base.entries()){
+ const id=discId(r),v=parsed.byId.get(id);
+ if(!v||groupLP(r)!==groupLP(v))continue;
+ seen.add(id);
+ const patch={};
+ if(!genresLP(r).length&&v.genre)patch.genre=v.genre;
+ if(!r.pressingYear&&v.pressingYear)patch.pressingYear=v.pressingYear;
+ items.push({r,i,id,patch,skip:{}})
+ }
+ return {items,ignored:parsed.ignored+parsed.byId.size-seen.size}
+}
+async function loadVinylDetails(input){
+ const session=window.privateSession,file=input.files[0];
+ if(!file)return;
+ try{
+ if(file.size>2000000||!file.name.toLowerCase().endsWith('.csv'))throw Error('Select the extracted CSV, up to 2 MB.');
+ const parsed=parseVinylDetails(await file.text());
+ if(!input.isConnected||session!==window.privateSession)return;
+ if(location.protocol==='file:'&&!window.lifeAuthorized){
+ privateVinylPreview=true;sampleRoom=true;shelf=freshShelf();
+ data.elite={vinyl:[...parsed.byId.values()],wishlist:[]};
+ document.body.classList.remove('privateGate');document.body.classList.add('sampleLP');
+ $('login').hidden=true;$('pageContext').textContent='Private CSV preview';
+ $('syncstate').textContent='Offline preview only · Reload to clear';
+ redrawLP();return
+ }
+ if(!window.lifeAuthorized||tab!=='Vinyl'||shelf.kind!=='vinyl'||sampleRoom)return;
+ const base=lifeRows('vinyl'),plan=planVinylDetails(parsed,base);
+ if(!plan.items.length)throw Error('No exact matches. Your collection is unchanged.');
+ endScan();
+ lpScan={base,session,items:plan.items,ignored:plan.ignored,localDetails:true,controllers:new Set(),phase:'review',off:{},stop:false};
+ redrawLP();updateScanCount();$('scanTitle')?.scrollIntoView?.({block:'start'})
+ }catch(err){if(input.isConnected)alert(err.message)}
+ finally{input.value=''}
+}
+function detailPicker(){
+ return '<details class="lpImport"><summary>Update genres and pressing years</summary><p>Choose your private vinyl CSV or Discogs collection export. This checks the full shelf by release ID, artist and album. It only fills blank fields. Review before saving.</p><label>Choose private CSV<input type="file" accept=".csv,text/csv" onchange="loadVinylDetails(this)"></label></details>'
+}
+function detailCounts(rows){
+ const tagged=rows.filter(r=>genresLP(r).length).length,dated=rows.filter(r=>r.pressingYear).length;
+ return '<p class="labInfo">'+tagged+' categorized · '+dated+' pressing years · '+(rows.length-dated)+' unknown years. Offline preview only. Changes disappear on refresh.</p>'
+}
+
 function vinylRoom(){
+ if(lpScan)return `<div class="lpRoom">${scanPanel(lpScan)}</div>`;
  const {rows,artists,genres,cost,value,matches,dupes}=lpModel(),owned=shelf.kind==='vinyl';
  const pick=matches.find(t=>t.r.id===shelf.spin)||matches[0];
  const option=(key,v,t)=>`<option value="${esc(v)}" ${shelf[key]===v?'selected':''}>${esc(t)}</option>`;
@@ -262,27 +642,27 @@ function vinylRoom(){
  if(shelf.tag)return batchLP(matches);
  if(shelf.open)return '<div class="lpRoom">'+head+lpEditor()+'</div>';
  if(vinylPreview)return '<div class="lpRoom">'+head+importer+'</div>';
- return `<div class="lpRoom">${head}${hero}${stats}
- <div class="lpHead"><div class="lpActions"><button onclick="lpEdit()">${owned?'+ Add album':'+ Add wish'}</button><button class="lpSoft" aria-pressed="${shelf.copies}" onclick="shelfSet('copies',!shelf.copies)">Duplicates (${dupes})</button></div>
+ return `<div class="lpRoom">${head}${privateVinylPreview&&owned?detailCounts(rows):''}${hero}${stats}${owned&&!sampleRoom?detailPicker():''}
+ <div class="lpHead"><div class="lpActions">${owned&&!privateVinylPreview?`<button onclick="openScan()" ${matches.length?'':'disabled'}>Auto fill details</button>`:''}<button onclick="lpEdit()">${owned?'+ Add album':'+ Add wish'}</button><button class="lpSoft" aria-pressed="${shelf.copies}" onclick="shelfSet('copies',!shelf.copies)">Duplicates (${dupes})</button></div>
  <div class="lpActions">${tabLP('view','grid','Grid')}${tabLP('view','list','List')}</div></div>
  ${filters}
  <div class="lpHead">${owned&&matches.some(t=>!genresLP(t.r).length)?`<button class="lpSoft" onclick="shelfSet('tag',true)">Assign genres</button>`:''}<small role="status">${matches.length} of ${rows.length} ${owned?'records':'wishes'}${shelf.copies?' · Same artist and title, including different pressings':''}</small>
  ${shelf.query||shelf.genre||shelf.copies?'<button class="lpSoft" onclick="shelfSet(\'reset\')">Reset filters</button>':''}</div>
  <div class="lpShelf ${shelf.view==='list'?'lpList':''}">${matches.map(({r,i,n})=>`<article class="lpItem">
  <button class="lpFace" aria-label="Edit ${esc(r.title)}" onclick="lpEdit(${i})">${jacket(r)}</button>
- <div class="lpInfo"><strong>${esc(r.title)}</strong><small>${esc(r.artist||'Unknown artist')}</small><small class="lpGenre">${esc(r.genre||'Uncategorized')}${n>1?' · '+n+' copies':''}</small>
+ <div class="lpInfo"><strong>${esc(r.title)}</strong><small>${esc(r.artist||'Unknown artist')}</small>${r.year||r.pressingYear?`<small>${[r.year&&'Album '+esc(r.year),r.pressingYear&&'Pressing '+esc(r.pressingYear)].filter(Boolean).join(' · ')}</small>`:''}<small class="lpGenre">${esc(r.genre||'Uncategorized')}${n>1?' · '+n+' copies':''}</small>
  <details><summary>Details</summary>
  ${[r.edition,r.date,r.notes].filter(Boolean).map(x=>'<p>'+esc(x)+'</p>').join('')}
  ${r.price!==''&&r.price!=null?'<p>Paid '+cashLP(Number(r.price))+'</p>':''}
  ${r.value!==''&&r.value!=null?'<p>Estimated '+cashLP(Number(r.value))+'</p>':''}
  <div class="lpActions"><button onclick="lpEdit(${i})">Edit</button><button class="lpSoft" onclick="removeLP(${i})">Delete</button></div></details></div></article>`).join('')||'<p>No matching albums.</p>'}</div>${importer}</div>`
 }
-function sampleVinyl(){
+function sampleVinyl(){if(privateVinylPreview)return;
  if(location.protocol!=='file:'||window.lifeAuthorized)return;
  sampleRoom=true;shelf=freshShelf();document.body.classList.remove('privateGate');document.body.classList.add('sampleLP');
  $('syncstate').textContent='Sample collection only · Changes disappear on refresh';
  $('login').hidden=true;$('pageContext').textContent='Vinyl preview';
- data.elite={vinyl:['Velvet Hour','Midnight Transit','Slow Avenue','Side Street','Sunday Light','Sunlit','Second Wind','Blue Room','After Hours','Midnight Transit','The Garden','Copper Sky'].map((title,i)=>({title,id:'demo'+i,artist:['Amber Street','West Quartet','Nina Wells','The Eight','Joy Chorus'][i%5],genre:i===3||i===8?'':['R&B','Jazz','Soul','Rap','Gospel'][i%5],price:18+i,value:25+i,edition:i===9?'Second pressing':'LP · Stereo'})),wishlist:[]};
+ data.elite={vinyl:['Velvet Hour','Midnight Transit','Slow Avenue','Side Street','Sunday Light','Sunlit','Second Wind','Blue Room','After Hours','Midnight Transit','The Garden','Copper Sky'].map((title,i)=>({title,id:'demo'+i,artist:['Amber Street','West Quartet','Nina Wells','The Eight','Joy Chorus'][i%5],genre:i===3||i===8?'':['R&B','Jazz','Soul','Rap','Gospel'][i%5],price:18+i,value:25+i,edition:(i===9?'Second pressing':'LP · Stereo')+' · '+(2001+i)})),wishlist:[]};
  data.elite.vinyl[9].artist='West Quartet';data.elite.vinyl[9].genre='Jazz';redrawLP()
 }
 
@@ -293,7 +673,7 @@ async function copyReport(){let t=$('report').textContent;try{await navigator.cl
 
 if(location.protocol==='https:'){checkUpdate();setInterval(checkUpdate,300000);document.addEventListener('visibilitychange',()=>{if(!document.hidden)checkUpdate()})}
 </script><script type="module">
-if(location.protocol==='file:'){$('syncstate').textContent='Local preview · Sign-in is available on the hosted dashboard only.';$('view').insertAdjacentHTML('beforeend','<section><h2>Vinyl Luxury Edition</h2><p>Try a sample collection offline. Your own records stay separate.</p><button onclick="sampleVinyl()">Preview Vinyl Library</button></section>');}
+if(location.protocol==='file:'){$('syncstate').textContent='Local preview · Sign-in is available on the hosted dashboard only.';$('view').insertAdjacentHTML('beforeend','<section><h2>Private vinyl preview</h2><p>Open your collection here without signing in. No uploads or changes to your live records.</p><label>Choose private CSV<input type="file" accept=".csv,text/csv" onchange="loadVinylDetails(this)"></label></section><section><h2>Vinyl Library · Auto fill 6.5.3</h2><p>Try a sample collection offline. Your own records stay separate.</p><button onclick="sampleVinyl()">Preview Vinyl Library</button></section>');}
 else if(!project.endsWith('-2027-dashboard')){$('syncstate').textContent='Open the original hosted dashboard address to connect.';}
 else (async()=>{try{
 const {initializeApp}=await import("https://www.gstatic.com/firebasejs/13.5.0/firebase-app.js");
@@ -301,23 +681,23 @@ const {getAuth,GoogleAuthProvider,signInWithPopup,signOut,onAuthStateChanged}=aw
 const {getFirestore,doc,getDocFromServer,onSnapshot,runTransaction}=await import("https://www.gstatic.com/firebasejs/13.5.0/firebase-firestore.js");
 const app=initializeApp({apiKey:"AIzaSyCyQ413K7W6zCMLz_0HYQv2Qeyvs4NtdXk",authDomain:`${project}.firebaseapp.com`,projectId:project,storageBucket:`${project}.firebasestorage.app`,messagingSenderId:"726753248269",appId:"1:726753248269:web:5aabdd89ea59d8056bc144"});
 const auth=getAuth(app),db=getFirestore(app),provider=new GoogleAuthProvider();provider.setCustomParameters({prompt:'select_account'});
-let hadSession=false;let ref=null,rev=null,base=null,unsub=null,busy=false,pending=false,blocked=false,remote=null,epoch=0;
+let hadSession=false;let ref=null,rev=null,base=null,unsub=null,busy=false,pending=false,blocked=false,remote=null,epoch=0;window.lpSyncBlocked=()=>blocked||busy||pending||!ref;
 const clone=x=>JSON.parse(JSON.stringify(x));const equal=(a,b)=>JSON.stringify(a)===JSON.stringify(b);const msg=t=>{$('syncstate').textContent=t;if(t.startsWith('Synced · '))$('lastSync').textContent='Last confirmed cloud sync: '+t.slice(9)};
 const local=()=>{localStorage.setItem(key,JSON.stringify(data))};
 const has=x=>x.books.length||x.movies.length||x.steps.length||x.lessons.length||Object.keys(x.learning).length||(x.pdu||[]).length||Object.keys(x.elite||{}).length;
 function showConflict(r){remote=r;blocked=true;$('reloadcloud').hidden=false;$('mergecloud').hidden=false;msg('Local and cloud records differ. Export a backup before choosing Load cloud records or Merge local records. Nothing has been overwritten.');}
 function remember(){try{localStorage.setItem(key+"-cloud",JSON.stringify({uid:auth.currentUser?.uid,rev,state:base}))}catch(e){}}
-function apply(r){shelf.open=false;shelf.editing=null;shelf.tag=false;vinylPreview=null;data=clone(r.state);rev=r.rev;base=clone(data);remember();local();edit=null;adding=false;learnOpen=false;render();msg('Synced · '+new Date(r.updated).toLocaleString());}
+function apply(r){endScan();shelf.open=false;shelf.editing=null;shelf.tag=false;vinylPreview=null;data=clone(r.state);rev=r.rev;base=clone(data);remember();local();edit=null;adding=false;learnOpen=false;render();msg('Synced · '+new Date(r.updated).toLocaleString());}
 async function flush(){if(!ref||blocked||busy||!pending)return;busy=true;const target=ref,session=epoch,expected=rev,snapshot=clone(data);try{const result=await runTransaction(db,async tx=>{const d=await tx.get(target),r=d.exists()?d.data():null;if((r?.rev??null)!==expected)return {conflict:r};const next={state:snapshot,rev:(expected??0)+1,updated:Date.now()};tx.set(target,next);return {next};});if(session!==epoch)return;if(result.conflict){showConflict(result.conflict);return;}rev=result.next.rev;base=snapshot;remember();pending=!equal(data,snapshot);msg('Synced · '+new Date(result.next.updated).toLocaleString());$('retry').hidden=true;}catch(e){if(session===epoch){msg('Not synced. Local records retained. '+e.message);$('retry').hidden=false;}}finally{if(session===epoch){busy=false;if(pending&&!blocked&&$('retry').hidden)flush();}}}
 window.cloudSave=()=>{if(!ref){msg('Saved locally. Sign in to sync.');return;}pending=true;if(blocked){msg('Local changes retained. Resolve cloud conflict to sync.');return;}msg('Saving to cloud…');flush();};
 $('login').disabled=false;$('login').onclick=async()=>{try{await signInWithPopup(auth,provider)}catch(e){msg('Sign-in failed: '+e.message)}};
-function clearPrivate(){window.lifeAuthorized=false;shelf=freshShelf();window.privateSession=(window.privateSession||0)+1;data={books:[],movies:[],steps:[],learning:{},lessons:[],light:false};for(const k of [key,key+'-cloud'])localStorage.removeItem(k);vinylPreview=null;lifeEdit=null;lifeHide=false;edit=null;adding=false;learnOpen=false;draftDirty=false;libraryQuery=movieQuery=vinylFilter='';tab='Home';$('status').textContent='';$('lastSync').textContent='No confirmed cloud sync this session.';render();}
+function clearPrivate(){endScan();window.lifeAuthorized=false;shelf=freshShelf();window.privateSession=(window.privateSession||0)+1;data={books:[],movies:[],steps:[],learning:{},lessons:[],light:false};for(const k of [key,key+'-cloud'])localStorage.removeItem(k);vinylPreview=null;lifeEdit=null;lifeHide=false;edit=null;adding=false;learnOpen=false;draftDirty=false;libraryQuery=movieQuery=vinylFilter='';tab='Home';$('status').textContent='';$('lastSync').textContent='No confirmed cloud sync this session.';render();}
 $('logout').onclick=async()=>{if(pending||busy||blocked){alert('Wait for confirmed cloud sync or resolve the conflict before signing out.');return;}if((draftDirty||vinylPreview)&&!confirm('Discard unsaved form edits or pending import and sign out?'))return;try{await signOut(auth);clearPrivate();msg('Signed out. Local dashboard records cleared.');}catch(e){msg('Sign-out or cache cleanup failed: '+e.message);}};
 $('retry').onclick=()=>{if(ref&&rev===null&&base===null){location.reload();return;}flush();};
 $('reloadcloud').onclick=()=>{if(!remote||!confirm('Replace local records with cloud records? Export a backup first.'))return;pending=false;blocked=false;apply(remote);$('reloadcloud').hidden=$('mergecloud').hidden=true;};
 $('mergecloud').onclick=()=>{if(!remote||!confirm('Merge records? Identical books and movies are deduplicated. For conflicting steps dates and learning months, this device wins.'))return;const a=clone(remote.state),b=clone(data);for(const k of ['books','movies'])for(const r of b[k])if(!a[k].some(x=>equal(x,r)))a[k].push(r);a.steps=[...new Map([...a.steps,...b.steps].map(r=>[r.date,r])).values()];a.learning={...a.learning,...b.learning};a.lessons=[...new Set([...a.lessons,...b.lessons])];a.pdu=[...new Map([...(a.pdu||[]),...(b.pdu||[])].map(r=>[r.id,r])).values()];a.elite={...a.elite,...b.elite};for(const k of ['gratitude','habits','reflections'])a.elite[k]={...remote.state.elite?.[k],...b.elite?.[k]};for(const k of ['faith','journal','vinyl','wishlist','rewards'])a.elite[k]=[...new Map([...(remote.state.elite?.[k]||[]),...(b.elite?.[k]||[])].map(r=>[r.id,r])).values()];a.light=b.light;rev=remote.rev;base=clone(remote.state);data=a;local();blocked=false;pending=true;$('reloadcloud').hidden=$('mergecloud').hidden=true;edit=null;adding=false;learnOpen=false;render();flush();};
-onAuthStateChanged(auth,async user=>{window.lifeAuthorized=false;shelf=freshShelf();window.privateSession=(window.privateSession||0)+1;vinylPreview=null;tab='Home';edit=lifeEdit=null;adding=learnOpen=draftDirty=false;libraryQuery=movieQuery=vinylFilter='';$('status').textContent='';$('lastSync').textContent='No confirmed cloud sync this session.';render();const session=++epoch;unsub?.();ref=null;rev=null;base=null;busy=pending=blocked=false;remote=null;$('reloadcloud').hidden=$('mergecloud').hidden=$('retry').hidden=true;$('login').hidden=!!user;$('logout').hidden=!user;if(!user){if(hadSession){try{clearPrivate()}catch(e){msg("Local cleanup failed: "+e.message);return;}}render();msg("Signed out · Sign in to access records");return;}hadSession=true;msg('Checking cloud records…');const target=doc(db,'users',user.uid,'dashboard','2027');try{const snap=await getDocFromServer(target);if(session!==epoch)return;ref=target;data={books:[],movies:[],steps:[],learning:{},lessons:[],light:false};let cached=null;try{cached=JSON.parse(localStorage.getItem(key+"-cloud"));if(cached?.uid===user.uid){const own=JSON.parse(localStorage.getItem(key));if(own)data=own}}catch(e){}
-window.lifeAuthorized=true;window.privateSession=(window.privateSession||0)+1;if(snap.exists()){const r=snap.data();if(equal(data,r.state)||!has(data)||(cached?.uid===user.uid&&equal(data,cached.state)))apply(r);else {showConflict(r);render();}}else{render();msg("Signed in · No cloud records found. Check your account before setup.");}unsub=onSnapshot(target,{includeMetadataChanges:true},snap=>{if(session!==epoch||snap.metadata.fromCache||snap.metadata.hasPendingWrites||!snap.exists()||busy)return;const r=snap.data();if(r.rev===rev)return;if(blocked||pending||(tab==='Vinyl'&&(shelf.open||shelf.tag||vinylPreview))||(['Faith','Vinyl','Rewards','Journal'].includes(tab)&&$('view').contains(document.activeElement))||adding||learnOpen||edit!==null||tab==='Growth'&&$('view').contains(document.activeElement)||tab==='PMP'&&$('pduform')?.contains(document.activeElement)){showConflict(r);return;}apply(r);},e=>msg('Cloud listener error: '+e.message));}catch(e){msg('Cloud access failed: '+e.message);$('retry').hidden=false;}});
+onAuthStateChanged(auth,async user=>{endScan();window.lifeAuthorized=false;shelf=freshShelf();window.privateSession=(window.privateSession||0)+1;vinylPreview=null;tab='Home';edit=lifeEdit=null;adding=learnOpen=draftDirty=false;libraryQuery=movieQuery=vinylFilter='';$('status').textContent='';$('lastSync').textContent='No confirmed cloud sync this session.';render();const session=++epoch;unsub?.();ref=null;rev=null;base=null;busy=pending=blocked=false;remote=null;$('reloadcloud').hidden=$('mergecloud').hidden=$('retry').hidden=true;$('login').hidden=!!user;$('logout').hidden=!user;if(!user){if(hadSession){try{clearPrivate()}catch(e){msg("Local cleanup failed: "+e.message);return;}}render();msg("Signed out · Sign in to access records");return;}hadSession=true;msg('Checking cloud records…');const target=doc(db,'users',user.uid,'dashboard','2027');try{const snap=await getDocFromServer(target);if(session!==epoch)return;ref=target;data={books:[],movies:[],steps:[],learning:{},lessons:[],light:false};let cached=null;try{cached=JSON.parse(localStorage.getItem(key+"-cloud"));if(cached?.uid===user.uid){const own=JSON.parse(localStorage.getItem(key));if(own)data=own}}catch(e){}
+window.lifeAuthorized=true;window.privateSession=(window.privateSession||0)+1;if(snap.exists()){const r=snap.data();if(equal(data,r.state)||!has(data)||(cached?.uid===user.uid&&equal(data,cached.state)))apply(r);else {showConflict(r);render();}}else{render();msg("Signed in · No cloud records found. Check your account before setup.");}unsub=onSnapshot(target,{includeMetadataChanges:true},snap=>{if(session!==epoch||snap.metadata.fromCache||snap.metadata.hasPendingWrites||!snap.exists()||busy)return;const r=snap.data();if(r.rev===rev)return;if(blocked||pending||(tab==='Vinyl'&&(shelf.open||shelf.tag||vinylPreview||lpScan))||(['Faith','Vinyl','Rewards','Journal'].includes(tab)&&$('view').contains(document.activeElement))||adding||learnOpen||edit!==null||tab==='Growth'&&$('view').contains(document.activeElement)||tab==='PMP'&&$('pduform')?.contains(document.activeElement)){showConflict(r);return;}apply(r);},e=>msg('Cloud listener error: '+e.message));}catch(e){msg('Cloud access failed: '+e.message);$('retry').hidden=false;}});
 window.addEventListener('online',()=>{if(pending)flush();});window.addEventListener('offline',()=>msg('Offline · changes remain on this device until synchronized'));
  }catch(error){$('syncstate').textContent='Unable to connect. Check your connection and refresh.';console.error(error)}})();
 </script></html>
