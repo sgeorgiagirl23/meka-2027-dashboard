@@ -49,7 +49,12 @@ body.sampleLP main{display:block;max-width:1080px}.lpRoom{padding:8px 0;min-widt
 .labCard h3{margin:0 0 12px;font:normal 24px Georgia,serif}.labCard small,.labRow small{display:block;margin:6px 0}.labOption,.labRow label{display:flex!important;align-items:flex-start;gap:12px;cursor:pointer;font-weight:500}.labOption{padding:16px;border-radius:14px;background:var(--panel2);margin:12px 0;border:1px solid var(--line)}.labCard input[type=checkbox]{flex-shrink:0;width:20px;height:20px;margin:1px 0}.labRow{display:grid;align-items:center;grid-template-columns:80px 1.2fr 1.5fr .9fr;gap:18px;padding:18px 0;border-top:1px solid var(--line)}.labRow a,.labInfo{color:var(--gold);font-size:14px}.labRow label{padding:5px 0;font-size:14px;margin:0}.labRow .lpTitle{font-size:11px}.labRow .lpStamp{display:none}.labRow .lpArtist{font-size:9px}#scanTitle{scroll-margin-top:12px}.labCard progress{width:100%}.labCard p{font-size:15px}.labInfo{padding:12px;background:var(--panel);border-radius:10px}
 @media(max-width:720px){.labRow{grid-template-columns:70px 1fr;gap:10px}.labRow>div:nth-child(n+3){grid-column:1/-1}.labRow label{min-height:38px;align-items:center}.labCard{padding:14px}.labCard .lpActions{gap:8px}.labOption{padding:12px}}
 
-.vinValue{padding:20px;margin:16px 0}.vinPrices{display:grid;grid-template-columns:1fr 1.25fr 1fr;align-items:center;text-align:center;margin:14px 0}.vinPrices div{font-size:13px;color:var(--muted)}.vinPrices div:nth-child(2){border-inline:1px solid var(--line)}.vinPrices strong{display:block;font:normal clamp(16px,2.5vw,30px) Georgia,serif;color:var(--ink)}.vinPrices div:nth-child(2) strong{font-size:clamp(19px,3.3vw,38px);color:var(--gold)}.vinValue summary{color:var(--gold);padding:12px 0}.vinBar{display:grid;grid-template-columns:minmax(85px,1fr) 3fr 40px;align-items:center;gap:8px;margin:8px 0}.vinBar progress{width:100%;margin:0}.vinBar b{text-align:right}.vinValue input{width:100%}@media(max-width:480px){.vinValue{padding:12px}.vinPrices{grid-template-columns:1fr 1fr;gap:6px}.vinPrices div:nth-child(2){grid-column:1/-1;grid-row:1;border:none}.vinPrices div:nth-child(2) strong{font-size:30px}} </style><main><aside id="side"><div class="brand"><span id="brandName">Growth.</span><small>THE SIGNATURE COLLECTION</small></div><button id="collapse" onclick="toggleSide()" aria-label="Toggle sidebar" title="Collapse or expand sidebar">▣</button><nav id="nav" aria-label="Dashboard navigation"></nav></aside><div id="workspace"><header><div class="topContext"><span class="mobileBrand">Growth. · </span><span id="pageContext">Overview</span> / 2027</div><section id="cloud"><b>Cloud synchronization</b><p id="syncstate" role="status">Connecting to Firebase…</p><button id="login" disabled>Sign in with Google</button> <button id="logout" hidden>Sign out</button> <button id="retry" hidden>Retry sync</button> <button id="reloadcloud" hidden>Load cloud records</button> <button id="mergecloud" hidden>Merge local records into cloud</button></section><div class="monogram" aria-hidden="true">G</div></header><div class="toolbar"><label for="month">Viewing month · 2027</label><select id="month"></select></div><div id="mobileNav" aria-label="Mobile navigation"></div><div id="view"></div><p id="status" role="status"></p><footer><span id="owner"></span>2027 PERSONAL GROWTH DASHBOARD · EMERALD SIGNATURE · VERSION 6.6.0 · CLOUD SYNC</footer></div></main><div id="updateNotice" hidden role="status"></div><div id="lastSync" role="status">No confirmed cloud sync this session.</div><script>
+.vinValue{padding:20px;margin:16px 0}.vinPrices{display:grid;grid-template-columns:1fr 1.25fr 1fr;align-items:center;text-align:center;margin:14px 0}.vinPrices div{font-size:13px;color:var(--muted)}.vinPrices div:nth-child(2){border-inline:1px solid var(--line)}.vinPrices strong{display:block;font:normal clamp(16px,2.5vw,30px) Georgia,serif;color:var(--ink)}.vinPrices div:nth-child(2) strong{font-size:clamp(19px,3.3vw,38px);color:var(--gold)}.vinValue summary{color:var(--gold);padding:12px 0}.vinBar{display:grid;grid-template-columns:minmax(85px,1fr) 3fr 40px;align-items:center;gap:8px;margin:8px 0}.vinBar progress{width:100%;margin:0}.vinBar b{text-align:right}.vinValue input{width:100%}@media(max-width:480px){.vinValue{padding:12px}.vinPrices{grid-template-columns:1fr 1fr;gap:6px}.vinPrices div:nth-child(2){grid-column:1/-1;grid-row:1;border:none}.vinPrices div:nth-child(2) strong{font-size:30px}} .guide67{background:var(--panel2);border:1px solid var(--line);border-radius:16px;padding:18px;margin:18px 0}.covers67{display:grid;grid-template-columns:repeat(auto-fill,minmax(155px,1fr));gap:22px 14px}.covers67 article{min-width:0}.covers67 strong{display:block;margin-top:10px}.covers67 label{display:flex;align-items:center;gap:8px;padding:10px 0}.covers67 a{color:var(--gold);font-size:13px}.lpRoom #start67{scroll-margin-top:20px}@media(max-width:480px){.covers67{grid-template-columns:1fr 1fr}.covers67 .lpArtist{font-size:9px}}
+.bar68{display:flex;align-items:center;flex-wrap:wrap;gap:12px;padding:16px 18px;margin:16px 0;border:1px solid var(--line);border-radius:15px;background:var(--panel);font-size:14px}
+.bar68>div:first-child{flex:1;min-width:170px}.bar68 b,.bar68 summary{color:var(--gold)}.bar68 progress{display:block;width:100%;height:7px;margin-top:9px;accent-color:var(--gold)}.bar68 details{width:100%}.bar68 summary{cursor:pointer}.bar68 input{max-width:100%}
+.sticky68{position:sticky;top:4px;z-index:4;padding:10px;border:1px solid var(--line);background:var(--panel);border-radius:12px;margin:12px 0;flex-wrap:wrap}.sticky68 small{color:var(--muted)}.lpRoom .guide67 small{display:block;margin:10px 0}
+@media(max-width:550px){.sticky68 button{font-size:12px;padding:8px}.sticky68{gap:6px;top:0}.bar68{padding:12px}.bar68 .lpActions{flex-wrap:wrap}}
+</style><main><aside id="side"><div class="brand"><span id="brandName">Growth.</span><small>THE SIGNATURE COLLECTION</small></div><button id="collapse" onclick="toggleSide()" aria-label="Toggle sidebar" title="Collapse or expand sidebar">▣</button><nav id="nav" aria-label="Dashboard navigation"></nav></aside><div id="workspace"><header><div class="topContext"><span class="mobileBrand">Growth. · </span><span id="pageContext">Overview</span> / 2027</div><section id="cloud"><b>Cloud synchronization</b><p id="syncstate" role="status">Connecting to Firebase…</p><button id="login" disabled>Sign in with Google</button> <button id="logout" hidden>Sign out</button> <button id="retry" hidden>Retry sync</button> <button id="reloadcloud" hidden>Load cloud records</button> <button id="mergecloud" hidden>Merge local records into cloud</button></section><div class="monogram" aria-hidden="true">G</div></header><div class="toolbar"><label for="month">Viewing month · 2027</label><select id="month"></select></div><div id="mobileNav" aria-label="Mobile navigation"></div><div id="view"></div><p id="status" role="status"></p><footer><span id="owner"></span>2027 PERSONAL GROWTH DASHBOARD · EMERALD SIGNATURE · VERSION 6.8.0 · CLOUD SYNC</footer></div></main><div id="updateNotice" hidden role="status"></div><div id="lastSync" role="status">No confirmed cloud sync this session.</div><script>
 const months=['January','February','March','April','May','June','July','August','September','October','November','December'];const lessons=['Introduction to AI','Machine learning and neural networks','Generative AI and language models','AI platforms and tools','Prompt engineering','AI agents and automation','Personal productivity','Project management and data analysis','Government, privacy and cybersecurity','Hallucinations, bias and deepfakes','AI ethics and governance','Final assessment and personal AI playbook'];const dates=[4,6,8,11,13,15,18,20,22,25,27,29];const project=location.pathname.split('/')[1];const key=project.split('-')[0]+'-growth-2027-v1';let data={books:[],movies:[],steps:[],learning:{},lessons:[],light:false};let tab='Home',m=0,edit=null,adding=false,learnOpen=false;const $=id=>document.getElementById(id);const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));const prefix=()=>`2027-${String(m+1).padStart(2,'0')}`;const inMonth=r=>r.date.startsWith(prefix());const sum=a=>a.reduce((s,r)=>s+Number(r.count),0);function save(){if(!window.lifeAuthorized||sampleRoom)return;try{localStorage.setItem(key,JSON.stringify(data));$('status').textContent='Saved on this browser.';window.cloudSave?.()}catch(e){$('status').textContent='Local saving failed. Export a backup before closing.'}}function weekStart(s){let d=new Date(s+'T12:00:00Z');d.setUTCDate(d.getUTCDate()-(d.getUTCDay()+6)%7);return d.toISOString().slice(0,10)}function weekRows(){let w={};data.steps.filter(inMonth).forEach(r=>{let k=weekStart(r.date);w[k]=sum(data.steps.filter(x=>weekStart(x.date)===k))});return w}function card(name,n,target,sub){return `<div class="card"><b>${icon(({Reading:"Books",Walking:"Steps"})[name]||name)}${name}</b><strong class="big">${n.toLocaleString()} / ${target.toLocaleString()}</strong><progress value="${Math.min(n,target)}" max="${target}"></progress><small>${sub}</small></div>`}function completed(){return Object.values(data.learning).filter(x=>x.complete).length}const icons={"Home": "<rect x=\"3\" y=\"3\" width=\"7\" height=\"7\" rx=\"1\"/><rect x=\"14\" y=\"3\" width=\"7\" height=\"7\" rx=\"1\"/><rect x=\"3\" y=\"14\" width=\"7\" height=\"7\" rx=\"1\"/><rect x=\"14\" y=\"14\" width=\"7\" height=\"7\" rx=\"1\"/>", "Books": "<path d=\"M12 6c-3-3-7-3-10-2v15c4-1 7 0 10 2 3-2 6-3 10-2V4c-3-1-7-1-10 2v15\"/>", "Steps": "<ellipse cx=\"7\" cy=\"7\" rx=\"3\" ry=\"5\" transform=\"rotate(-20 7 7)\"/><ellipse cx=\"17\" cy=\"16\" rx=\"3\" ry=\"5\" transform=\"rotate(20 17 16)\"/>", "Movies": "<rect x=\"3\" y=\"8\" width=\"18\" height=\"13\" rx=\"2\"/><path d=\"m3 8 16-5 2 5M8 6l3 3m3-5 3 3\"/>", "Learning": "<path d=\"m2 9 10-5 10 5-10 5-10-5zm4 2v6c4 3 8 3 12 0v-6m4-2v8\"/>", "Reports": "<path d=\"M4 3v17h17M8 16v-5m5 5V7m5 9V4\"/>", "Settings": "<circle cx=\"12\" cy=\"12\" r=\"4\"/><path d=\"M12 2v3m0 14v3M2 12h3m14 0h3M5 5l2 2m10 10 2 2M5 19l2-2M17 7l2-2\"/>"};icons.PMP='<circle cx="12" cy="9" r="6"/><path d="m8 14-2 8 6-3 6 3-2-8"/>';icons.Growth='<path d="M12 22V11M12 15C4 15 3 10 3 5c6 0 9 3 9 10Zm0-4c0-6 4-9 9-9 0 6-3 9-9 9Z"/>';function icon(t){return `<svg viewBox="0 0 24 24" aria-hidden="true">${icons[t]||icons.Home}</svg>`}function ring(n,t){let p=Math.min(100,Math.round(n/t*100));return `<div class="ring" style="--pct:${p}%"><span>${p}%</span></div>`}function displayStars(r){let n=Number(r);return Number.isInteger(n)&&n>=1&&n<=5?'★'.repeat(n)+'☆'.repeat(5-n):'Not rated'}function starButtons(r){return [1,2,3,4,5].map(i=>`<button type="button" aria-label="${i} stars" aria-pressed="${Number(r)===i}" onclick="setRating('${i}')">${Number(r)>=i?'★':'☆'}</button>`).join('')+`<button type="button" onclick="setRating('Not rated')">Clear rating</button>`}function setRating(r){$('rating').value=r;$('stars').innerHTML=starButtons(r)}const pduCats=['Ways of Working','Power Skills','Business Acumen','Giving Back'];
 function validProfile(p){
  const list=(a,n)=>Array.isArray(a)&&a.length===n&&a.every(x=>Number.isFinite(x)&&x>=0&&x<=60);
@@ -94,7 +99,7 @@ function pmpVisual(){let rows=pduRows(),total=starting()+pduSum(rows);return `<s
 function learningVisual(){return `<section><div class="goalrow"><h2>Annual learning journey</h2>${ring(completed(),goal('learning'))}</div><div class="visualgrid">${months.map((n,i)=>`<button onclick="m=${i};$('month').value=m;render()"><strong>${n}</strong><br>${esc(data.learning[i]?.topic||(i===0?'Artificial Intelligence':'Not selected'))}<br><small>${data.learning[i]?.complete?'Completed':'In progress'}</small></button>`).join('')}</div></section>`}
 function growthVisual(){let e=elite();return `<section><h2>Habit calendar · ${months[m]}</h2>${calendarVisual(d=>{let n=Object.values(e.habits?.[d]||{}).filter(Boolean).length;return n?n+'/5':''})}<h2>Gratitude history</h2><div class="visualgrid">${Object.entries(e.gratitude||{}).filter(([d,v])=>v).sort((a,b)=>b[0].localeCompare(a[0])).map(([d,v])=>`<div class="visualtile"><strong>${esc(d)}</strong><p>${esc(v)}</p></div>`).join('')||'<p>No gratitude entries yet.</p>'}</div><h2>Vision gallery</h2><form onsubmit="event.preventDefault();eliteSet('visionImages',this.elements.urls.value)"><label>Image URLs (HTTPS, one per line)</label><textarea name="urls">${esc(e.visionImages)}</textarea><button>Save vision images</button></form><div class="visualgrid">${String(e.visionImages||'').split('\n').filter(x=>/^https:\/\//i.test(x.trim())).map(x=>`<div class="visualtile"><img src="${esc(x.trim())}" alt="Vision inspiration" loading="lazy" referrerpolicy="no-referrer"></div>`).join('')}</div></section>`}
 function visualEnhance(){let v=$('view');v.classList.toggle('gallery',visualMode[tab]==='gallery');if(['Books','Movies'].includes(tab)){let x=document.createElement('section');x.innerHTML=`<div class="visualhead"><strong>${tab==='Books'?'Bookshelf':'Poster gallery'}</strong><button onclick="visualMode[tab]=visualMode[tab]==='gallery'?'list':'gallery';render()">${visualMode[tab]==='gallery'?'Switch to list':'Switch to gallery'}</button></div>`;v.insertBefore(x,v.firstChild.nextSibling)}if(tab==='Growth'){v.insertAdjacentHTML('beforeend',growthVisual());v.querySelectorAll('.trophy').forEach(t=>{let ok=t.textContent.includes('Unlocked');t.classList.toggle('locked',!ok);t.insertAdjacentHTML('afterbegin',`<div class="medal" aria-hidden="true">${ok?'♛':'◇'}</div>`)})}}
-const BUILD_VERSION='6.6.0';async function checkUpdate(){if(location.protocol!=='https:')return;try{let u=new URL(location.href);u.search='?updateCheck='+Date.now();let r=await fetch(u,{cache:'no-store'});if(!r.ok)return;let html=await r.text(),v=html.match(/VERSION\s+(\d+(?:\.\d+)+)/i)?.[1];if(v&&v!==BUILD_VERSION&&v.localeCompare(BUILD_VERSION,undefined,{numeric:true})>0){let n=$('updateNotice');n.hidden=false;n.textContent='Version '+v+' is available. Finish and save any edits, then refresh this page.'}}catch(e){}}
+const BUILD_VERSION='6.8.0';async function checkUpdate(){if(location.protocol!=='https:')return;try{let u=new URL(location.href);u.search='?updateCheck='+Date.now();let r=await fetch(u,{cache:'no-store'});if(!r.ok)return;let html=await r.text(),v=html.match(/VERSION\s+(\d+(?:\.\d+)+)/i)?.[1];if(v&&v!==BUILD_VERSION&&v.localeCompare(BUILD_VERSION,undefined,{numeric:true})>0){let n=$('updateNotice');n.hidden=false;n.textContent='Version '+v+' is available. Finish and save any edits, then refresh this page.'}}catch(e){}}
 
 let libraryScope='all',libraryQuery='',librarySort='recent';function libraryRows(){let q=libraryQuery.trim().toLowerCase();return data.books.map((r,i)=>({r,i})).filter(x=>(libraryScope==='all'||inMonth(x.r))&&(!q||[x.r.title,x.r.author].some(v=>String(v||'').toLowerCase().includes(q)))).sort((a,b)=>{let x=a.r,y=b.r;return librarySort==='title'?String(x.title||'').localeCompare(String(y.title||'')):librarySort==='author'?String(x.author||'').localeCompare(String(y.author||'')):librarySort==='rating'?(Number(y.rating)||0)-(Number(x.rating)||0)||y.date.localeCompare(x.date):y.date.localeCompare(x.date)})}function librarySearch(v){libraryQuery=v;render();let el=$('librarySearch');el.focus();el.setSelectionRange(v.length,v.length)}function libraryControls(){return `<section><div class="formgrid"><div><label for="libraryScope">View books</label><select id="libraryScope" onchange="libraryScope=this.value;render()"><option value="all" ${libraryScope==='all'?'selected':''}>All Books</option><option value="month" ${libraryScope==='month'?'selected':''}>Selected Month</option></select></div><div><label for="librarySort">Sort books</label><select id="librarySort" onchange="librarySort=this.value;render()">${[['recent','Most recent'],['title','Title A–Z'],['author','Author A–Z'],['rating','Highest rated']].map(([v,l])=>`<option value="${v}" ${librarySort===v?'selected':''}>${l}</option>`).join('')}</select></div><div class="wide"><label for="librarySearch">Search title or author</label><input id="librarySearch" type="search" value="${esc(libraryQuery)}" oninput="librarySearch(this.value)" placeholder="Search your library"></div></div><small>${libraryRows().length} matching books</small></section>`}
 const homeOptions=[['progress','Goal progress'],['focus','Today’s focus'],['actions','Quick actions'],['scripture','Daily scripture'],['monthly','Monthly snapshot']];
@@ -186,17 +191,23 @@ function removeLP(i){
  lpWrite(lifeRows(shelf.kind).filter((r,j)=>i!==j))
 }
 async function artLP(file){
- if(!/^image\/(png|jpeg|webp)$/i.test(file.type)||file.size>12000000)throw Error('Choose a JPG, PNG or WebP image up to 12 MB.');
+ const issue=msg=>Object.assign(Error(msg),{coverIssue:true});
+ if(!file.size)throw issue('Empty image response.');
+ if(file.size>12000000)throw issue('Image exceeds 12 MB.');
+ const sig=new Uint8Array(await file.slice(0,12).arrayBuffer());
+ const kind=sig[0]===255&&sig[1]===216?'jpeg':sig[0]===137&&sig[1]===80?'png':String.fromCharCode(...sig.slice(8))==='WEBP'?'webp':'';
+ if(!kind)throw issue('No supported JPG, PNG or WebP image in response.');
+ file=file.slice(0,file.size,'image/'+kind);
  const img=new Image(),url=URL.createObjectURL(file);
  try{
- img.src=url;await img.decode();
+ img.src=url;try{await img.decode()}catch{throw issue("Browser could not decode image.")}
  const w=img.naturalWidth,h=img.naturalHeight,d=Math.min(w,h),canvas=document.createElement('canvas');
- for(const size of [180,144,112,88]){
+ for(const [size,quality] of [[240,.84],[210,.8],[192,.76],[176,.71],[160,.66],[148,.6],[140,.53],[132,.48],[124,.46],[116,.44],[108,.42],[100,.4],[92,.39],[84,.37],[76,.36],[64,.35],[56,.32],[48,.28]]){
  canvas.width=canvas.height=size;
- canvas.getContext('2d').drawImage(img,(w-d)/2,(h-d)/2,d,d,0,0,size,size);
- const encoded=canvas.toDataURL('image/webp',.68);if(encoded.length<3600)return encoded
+ const ctx=canvas.getContext('2d');ctx.imageSmoothingQuality='high';ctx.drawImage(img,(w-d)/2,(h-d)/2,d,d,0,0,size,size);
+ const encoded=canvas.toDataURL('image/webp',quality);if(encoded.startsWith('data:image/webp;base64,')&&encoded.length<3820)return encoded
  }
- throw Error('Choose a simpler cover image.');
+ throw issue('Could not fit thumbnail within storage limit.');
  }finally{URL.revokeObjectURL(url)}
 }
 async function saveLP(e){
@@ -213,6 +224,7 @@ async function saveLP(e){
  if(i===null)rows.push(r);else rows[i]=r;
  if(new Blob([JSON.stringify({...data,elite:{...elite(),[kind]:rows}})]).size>650000)throw Error('Storage limit reached. Export a backup before adding more artwork.');
  shelf={...freshShelf(),kind,view:shelf.view,sort:shelf.sort,spin:kind==='vinyl'?r.id:null};draftDirty=false;lpWrite(rows)
+ if(i===null&&auto68&&kind==='vinyl'&&!r.art&&r.artist&&lifeRows('vinyl').includes(r))autoFind68(r)
  }catch(err){if(f.isConnected){draftDirty=true;alert(err.message)}}finally{f.querySelector('button[type=submit]').disabled=false}
 }
 function lpEditor(){
@@ -221,8 +233,8 @@ function lpEditor(){
  return `<section><h2>${shelf.editing===null?'Add':'Edit'} ${owned?'album':'wishlist item'}</h2><form id="lpEditForm" onsubmit="saveLP(event)"><div class="formgrid">
  ${input('title','Album','text','required')}${input('artist','Artist')}${input('genre','Genres, separated by commas','text','list="genresLP"')}<datalist id="genresLP">${[...new Set(['Gospel','Jazz','R&B','Rap','Soul','Reggae',...lpModel().genres.values()])].map(x=>'<option value="'+esc(x)+'"></option>').join('')}</datalist>
  ${owned?input('year','Original album year','number','min="1900" max="2100"')+input('pressingYear','Pressing year','number','min="1900" max="2100"')+input('edition','Pressing / edition')+input('date','Purchase or Discogs date added','date')+input('price','Purchase price ($)','number','min="0" step="any"')+input('value','Estimated value ($)','number','min="0" step="any"'):''}
- <label>Album cover<input name="artFile" type="file" accept="image/jpeg,image/png,image/webp"></label></div>
- <small>A small square copy is saved with the record and included in backups.</small>
+ <label>${r.art?'Replace cover':'Album cover'}<input name="artFile" type="file" accept="image/jpeg,image/png,image/webp"></label></div>
+ <small>Choose a JPG, PNG or WebP. A square thumbnail is included in backups. A new image replaces the current sleeve.</small>
  ${r.art?'<label><input type="checkbox" name="clearArt"> Remove artwork</label>':''}
  <label>Notes<textarea name="notes">${esc(r.notes)}</textarea></label><div class="lpActions"><button type="submit">Save record</button><button class="lpSoft" type="button" onclick="shelfSet('open',false)">Cancel</button></div></form></section>`
 }
@@ -324,7 +336,7 @@ async function findMusic(s,r){
  const g=matchGroup(result?.['release-groups']||[],r);
  if(!g)return {};
  const info={mbid:g.id,year:lpYear(g['first-release-date']),genre:bestGenres(g.tags)};
- if(!info.genre&&!s.stop&&!s.trial){
+ if(!info.genre&&!s.stop&&!s.trial&&!s.covers){
  try{const full=await requestLP(s,'music',root+g.id+'?inc=genres+artists&fmt=json');
  info.genre=bestGenres(full?.genres,true);
  if(!info.genre){
@@ -435,8 +447,8 @@ function saveScan(){
  if(!sampleRoom&&window.lpSyncBlocked?.()){alert('Wait for sync or resolve the cloud conflict before applying changes.');return}
  const rows=scanRows(s),n=rows.filter((r,i)=>r!==s.base[i]).length;
  if(!n){alert('Select at least one detail to save.');return}
- if(new Blob([JSON.stringify({...data,elite:{...elite(),vinyl:rows}})]).size>650000){alert('Storage limit reached. Uncheck Covers to save the text first, then try fewer covers.');return}
- if(!confirm('Apply selected details to '+n+' records? Existing fields will stay in place. Listing prices are for reference only.'))return;
+ if(new Blob([JSON.stringify({...data,elite:{...elite(),vinyl:rows}})]).size>650000){alert('Storage limit reached. Uncheck a few covers and try again.');return}
+ if(!confirm(s.covers?((sampleRoom?'Preview ':'Save ')+n+' selected covers? '+(sampleRoom?'No live records will change.':'Existing artwork will stay in place.')):'Apply selected details to '+n+' records? Existing fields will stay in place. Listing prices are for reference only.'))return;
  endScan();shelf={...freshShelf(),view:shelf.view,sort:shelf.sort};lpWrite(rows)
 }
 
@@ -513,6 +525,7 @@ function demoArtLP(j){
 
 
 function sourceIssue(e){
+ if(e.coverIssue)return e.message;
  if(e.status===401)return 'Authentication required (HTTP 401). This check will stay off. No credentials needed here.';
  if(e.status===503)return 'Service busy (HTTP 503). Try again later.';
  if(e.status===429)return 'Rate limited (HTTP 429). Please wait before retrying.';
@@ -616,7 +629,7 @@ function detailPicker(){
 }
 function detailCounts(rows){
  const tagged=rows.filter(r=>genresLP(r).length).length,dated=rows.filter(r=>r.pressingYear).length;
- return '<p class="labInfo">'+tagged+' categorized · '+dated+' pressing years · '+(rows.length-dated)+' unknown years. Offline preview only. Changes disappear on refresh.</p>'
+ return '<p class="labInfo">'+tagged+' categorized · '+dated+' pressing years · '+(rows.length-dated)+' unknown years. Private preview. Export your covers before refreshing.</p>'
 }
 
 function validateQuote(v){
@@ -674,7 +687,177 @@ function quotePanel(rows){
  ${['Low','Median','High'].map(t=>`<label>${t} ($)<input type="number" required name="${t.toLowerCase()}" min="0" step="0.01"></label>`).join('')}</div><button>Review snapshot</button></form></details></section>`
 }
 
+
+let auto68=false;
+const tried68=new Set();
+function reset68(){guide67.clear();tried68.clear();auto68=false}
+function shelf68(rows){
+ const n=rows.filter(r=>r.art).length;
+ return `<div class="bar68"><div><b>Album artwork</b> · ${n} of ${rows.length} covers
+ <progress max="${rows.length||1}" value="${n}" aria-label="Covers added"></progress></div>
+ <div class="lpActions"><button onclick="open67()">Find covers</button>
+ ${n?'<button class="lpSoft" onclick="export68()">Export covers</button>':''}</div>
+ <details><summary>Artwork options</summary>
+ <label class="labOption"><input type="checkbox" ${auto68?'checked':''} onchange="auto68=this.checked"> Automatically look up new albums this session</label>
+ <small>When you add a single record without a cover, MusicBrainz receives the artist and album title. Cover Art Archive receives catalog IDs. Both can see your IP address. Review each match before applying it. Bulk imports stay manual.</small>
+ <p>To replace a cover, select the sleeve, choose an image, then save the record. Export approved covers before leaving a preview. Keep the exported file private.</p>
+ <label>Import private covers for review<input type="file" accept=".json" onchange="import68(this)"></label></details></div>`
+}
+function export68(){
+ if(!sampleRoom&&!window.lifeAuthorized)return;
+ const records=lifeRows('vinyl').filter(r=>r.art).map(r=>({id:r.id,artist:r.artist,title:r.title,art:r.art}));
+ const a=document.createElement('a');a.download='PRIVATE-Approved-Covers.json';
+ const url=URL.createObjectURL(new Blob([JSON.stringify({format:'covers-v1',records})],{type:'application/json'}));a.href=url;a.click();setTimeout(()=>URL.revokeObjectURL(url),5000)
+}
+async function import68(el){
+ const f=el.files[0],session=window.privateSession;if(!f)return;
+ try{
+ if(f.size>1500000)throw Error();
+ const g=JSON.parse(await f.text());
+ if(!el.isConnected||session!==window.privateSession||(!sampleRoom&&!window.lifeAuthorized))return;
+ if(g.format!=='covers-v1'||!Array.isArray(g.records))throw Error();
+ const base=lifeRows('vinyl'),items=[];
+ for(const [i,r] of base.entries()){
+ if(r.art||!r.id)continue;
+ const v=g.records.find(v=>v.id===r.id&&groupLP(v)===groupLP(r));
+ if(!v)continue;
+ if(typeof v.art!=='string'||v.art.length>12000||!/^data:image\/(webp|jpeg|png);base64,[a-z0-9+/]+=*$/i.test(v.art))throw Error();
+ items.push({i,r,patch:{art:v.art},skip:{},kind:'Private file'})
+ }
+ if(!items.length){alert('No matching records need artwork. Existing covers stay in place.');return}
+ endScan();lpScan={covers:true,base,items,done:items.length,phase:'review',session,controllers:new Set(),off:{},fail:{}};
+ redrawLP();$('start67')?.scrollIntoView()
+ }catch{alert('Choose a valid PRIVATE-Approved-Covers.json export.')}finally{el.value=''}
+}
+function direct68(all=false){
+ const s=lpScan;if(!s||s.phase!=='choose')return;
+ s.items=s.items.filter(t=>t.path&&!tried68.has(t.id)).slice(0,all?Infinity:12);
+ return run67(true)
+}
+function autoFind68(r){
+ open67();const s=lpScan;
+ s.items=s.items.filter(t=>t.r===r);
+ if(!s.items.length){closeScan();return}
+ $('titles67').checked=true;run67(false)
+}
+
+let guide67=new Map();
+const safe67=path=>/^(release|release-group)\/[a-f0-9]{8}-(?:[a-f0-9]{4}-){3}[a-f0-9]{12}$/i.test(path);
+async function load67(el,preview=false){
+ const session=window.privateSession,f=el.files[0];if(!f)return;
+ try{
+ if(f.size>300000)throw Error();
+ const g=JSON.parse(await f.text());
+ if(!el.isConnected||session!==window.privateSession)return;
+ if(g.format!=='cover-guide-v1'||!Array.isArray(g.records)||!g.records.length)throw Error();
+ const map=new Map(),rows=[];
+ for(const r of g.records){
+ if(!/^\d+$/.test(r.release_id)||map.has(r.release_id)||!r.title||!r.artist||(r.path&&!safe67(r.path)))throw Error();
+ const item={id:'discogs:'+r.release_id+':1',artist:String(r.artist),title:String(r.title),genre:String(r.genre||''),pressingYear:lpYear(r.pressingYear)};
+ rows.push(item);map.set(r.release_id,{key:groupLP(item),path:r.path||'',alts:Array.isArray(r.alts)?r.alts.filter(a=>typeof a==='string'&&safe67(a)).slice(0,3):[]})
+ }
+ if(preview){
+ if(location.protocol!=='file:'||window.lifeAuthorized)return;
+ privateVinylPreview=sampleRoom=true;shelf=freshShelf();data.elite={vinyl:rows,wishlist:[]};
+ document.body.classList.remove('privateGate');document.body.classList.add('sampleLP');
+ $('login').hidden=true;$('pageContext').textContent='Cover preview';$('syncstate').textContent='Preview only · Reload to clear'
+ }else if(!window.lifeAuthorized||tab!=='Vinyl'||shelf.kind!=='vinyl')return;
+ tried68.clear();guide67=map;open67()
+ }catch(e){if(el.isConnected)alert('Choose PRIVATE-Cover-Guide-6.8.json from your Private folder.')}finally{el.value=''}
+}
+function open67(){
+ if(!sampleRoom&&!window.lifeAuthorized)return;
+ endScan();
+ const items=lpModel().matches.filter(t=>!t.r.art).map(({r,i})=>{
+ const id=discId(r),g=guide67.get(id);
+ return {r,i,id,path:g?.key===groupLP(r)?g.path:'',alts:g?.alts||[],patch:{},skip:{}}
+ });
+ lpScan={covers:true,base:lifeRows('vinyl'),items,phase:'choose',session:window.privateSession,stop:false,controllers:new Set(),off:{},fail:{}};
+ redrawLP();$('start67')?.scrollIntoView?.()
+}
+function panel67(s){
+ const deck=s.items,ready=deck.filter(t=>t.path&&!tried68.has(t.id)),found=deck.filter(t=>t.patch.art);
+ const head=`<div id="start67" class="lpHead"><div><div class="eyebrow">VINYL LIBRARY · ARTWORK</div><h2>Find album covers</h2></div><button class="lpSoft" onclick="closeScan()">Back to shelf</button></div>`;
+ if(s.phase==='choose')return head+`<section class="labCard"><h3>${deck.length} missing covers in this view</h3><p>Records with artwork are skipped. Review each match before saving. Album covers can vary by pressing.</p>
+ ${!sampleRoom?'<label>Load a private cover guide<input type="file" accept=".json" onchange="load67(this)"></label>':''}
+ ${ready.length?`<div class="guide67"><h3>${ready.length} albums ready to check</h3><p>Send these catalog IDs to Cover Art Archive and its image hosts. No account or album search needed.</p><div class="lpActions"><button onclick="direct68()">Check ${ready.length>12?'next 12':ready.length} covers</button>${ready.length>12?'<button class="lpSoft" onclick="direct68(true)">Check all '+ready.length+'</button>':''}</div><small>Some albums have alternate editions. Check the artwork before accepting.</small><details><summary>Albums in this check</summary>${ready.map(t=>'<p>'+esc(t.r.artist)+' · '+esc(t.r.title)+'</p>').join('')}</details></div>`:''}
+ ${deck.some(t=>tried68.has(t.id))?'<button class="lpSoft" onclick="tried68.clear();redrawLP()">Include previously checked albums</button>':''}
+ ${deck.length?`<details><summary>Search for other artwork</summary><p>For remaining albums, select Only albums without guide links and allow artist and album searches.</p><p>MusicBrainz receives Discogs release links. If enabled, title searches also share artist and album names for unmatched records. Cover Art Archive receives catalog IDs.</p><label>Check<select id="limit67"><option value="10">First 10 missing</option><option value="25">First 25 missing</option><option value="unguided">Only albums without guide links</option><option value="50000">All missing in this view</option></select></label><label class="labOption"><input type="checkbox" id="titles67">Allow artist and album searches</label><button onclick="run67(false)">Start cover search</button></details>`:''}
+ <small>External sites see your IP address. No files, notes, prices or account credentials are sent. ${sampleRoom?'Preview changes disappear on refresh.':'Only approved thumbnails sync.'}</small></section>`;
+ if(s.phase==='running')return head+`<section><h3>Checking artwork</h3><progress id="lpProgress" max="${deck.length}" value="${s.done}"></progress><p id="lpProgressText" role="status">Checking catalog links…</p><button id="lpStop" onclick="stopScan()">Stop and review</button></section>`;
+ return head+`<section class="labCard"><h3>${found.length} covers found · ${s.done} of ${deck.length} checked</h3><p>${s.stop?'Stopped early. ':''}Uncheck incorrect artwork. Other records keep their current sleeves.</p>
+ ${s.off.music||s.off.art?'Paused · '+Object.keys(s.off).filter(k=>s.off[k]).map(k=>k==='music'?'MusicBrainz':'Cover Art Archive').join(', '):''}
+ <div class="lpActions sticky68"><button onclick="saveScan()" ${found.length?'':'disabled'}>${sampleRoom?'Preview selected covers':'Save selected covers'}</button><button class="lpSoft" onclick="closeScan()">Back to shelf</button><small id="status68" role="status"></small></div>
+ <div class="covers67">${deck.map((t,i)=>`<article>${jacket(t.patch.art?{...t.r,art:t.patch.art}:t.r)}<strong>${esc(t.r.title)}</strong><small>${esc(t.r.artist)}</small>
+ ${t.patch.art?`<label><input type="checkbox" ${t.skip.art?'':'checked'} onchange="lpScan.items[${i}].skip.art=!this.checked;count67()"> Use cover</label>${t.source?`<a href="https://musicbrainz.org/${t.source}" target="_blank" rel="noreferrer">${esc(t.kind)}</a>`:'<small>Private file</small>'}`:`<small>${esc(t.status||'Not checked')}</small>`}</article>`).join('')}</div>
+ <div class="lpHead"><span id="count67" role="status"></span><button onclick="saveScan()" ${found.length?'':'disabled'}>${sampleRoom?'Preview selected covers':'Save selected covers'}</button><button class="lpSoft" onclick="closeScan()">Discard</button></div>
+ <small>${sampleRoom?'Refresh clears this preview.':'Only approved thumbnails will be added.'}</small></section>`
+}
+function count67(){
+ if(!lpScan?.covers||!$('count67'))return;
+ const rows=scanRows(lpScan),bytes=new Blob([JSON.stringify({...data,elite:{...elite(),vinyl:rows}})]).size;
+ $('count67').textContent=rows.filter((r,i)=>lpScan.base[i]!==r).length+' selected · '+(bytes<=650000?'Within storage limit':'Uncheck some covers to fit')
+ if($('status68'))$('status68').textContent=$('count67').textContent
+}
+async function links67(s){
+ const root='https://www.discogs.com/release/',map=new Map(),ids=[...new Set(s.items.map(t=>t.id).filter(Boolean))];
+ for(let i=0;i<ids.length&&!s.stop&&!s.off.music;i+=12){
+ const batch=ids.slice(i,i+12);
+ try{
+ const result=await requestLP(s,'music','https://musicbrainz.org/ws/2/url?fmt=json&inc=release-rels&'+batch.map(id=>'resource='+encodeURIComponent(root+id)).join('&'));
+ for(const rec of result?.urls||result?.['url-list']||(result?[result]:[])){
+ const id=batch.find(id=>rec.resource===root+id);
+ if(!id)continue;
+ const hits=[...new Set((rec.relations||[]).filter(x=>x.type==='discogs'&&safe67('release/'+x.release?.id)).map(x=>'release/'+x.release.id))];
+ if(hits.length===1)map.set(id,hits[0])
+ }
+ }catch(e){s.linkError=sourceIssue(e)}
+ }
+ return map
+}
+async function run67(direct){
+ const s=lpScan;if(!s?.covers||!scanCurrent(s)||s.phase!=='choose')return;
+ const titles=!direct&&$('titles67').checked;
+ s.items=direct?s.items.filter(t=>t.path):$('limit67').value==='unguided'?s.items.filter(t=>!t.path):s.items.slice(0,Number($('limit67').value));
+ if(!s.items.length){alert('No albums in that group. Choose another search.');open67();return}
+ s.phase='running';s.done=0;redrawLP();
+ const links=direct?new Map():await links67(s),cache=new Map();
+ for(const t of s.items){
+ if(!scanCurrent(s)||s.stop||s.off.art)break;
+ $('lpProgressText').textContent=(s.done+1)+' of '+s.items.length+' · '+t.r.title;
+ const attempt=async(path,kind)=>{
+ if(!safe67(path)||s.stop||s.off.art||t.patch.art||!scanCurrent(s))return;
+ try{
+ if(!cache.has(path)){
+ $('lpProgressText').textContent=(s.done+1)+' of '+s.items.length+' · '+t.r.title+' · '+kind;
+ const blob=await requestLP(s,'art','https://coverartarchive.org/'+path+'/front-250');
+ cache.set(path,blob&&!s.stop?await artLP(blob):null)
+ }
+ const art=cache.get(path);
+ if(art&&scanCurrent(s)&&!s.stop){t.source=path;t.kind=kind;t.patch.art=art}
+ else t.status='No image available'
+ }catch(e){t.status=sourceIssue(e)}
+ };
+ await attempt(links.get(t.id),'Linked pressing');
+ await attempt(t.path,'Album guide');
+ if(t.path&&!s.stop&&!s.off.art){
+ for(const alt of t.alts||[]){if(t.patch.art||s.stop||s.off.art)break;await attempt(alt,'Alternate edition')}
+ if(!s.stop&&!s.off.art)tried68.add(t.id)
+ }
+ if(titles&&!s.stop&&!s.off.music&&!s.off.art&&!t.patch.art&&t.r.artist&&t.r.title){
+ try{const info=await findMusic(s,t.r);if(info.mbid)await attempt('release-group/'+info.mbid,'Album match');else if(!t.status)t.status='No single album match'}catch(e){t.status=sourceIssue(e)}
+ }
+ if(!t.status)t.status=s.linkError||'No linked pressing';
+ if(!scanCurrent(s)||s.stop)break;
+ s.done++;$('lpProgress').value=s.done
+ }
+ if(!scanCurrent(s))return;
+ s.phase='review';redrawLP();count67();$('start67')?.scrollIntoView?.()
+}
+
+
 function vinylRoom(){
+ if(lpScan?.covers)return `<div class="lpRoom">${panel67(lpScan)}</div>`;
  if(lpScan)return `<div class="lpRoom">${scanPanel(lpScan)}</div>`;
  const {rows,artists,genres,cost,value,matches,dupes}=lpModel(),owned=shelf.kind==='vinyl';
  const pick=matches.find(t=>t.r.id===shelf.spin)||matches[0];
@@ -697,8 +880,8 @@ function vinylRoom(){
  if(shelf.tag)return batchLP(matches);
  if(shelf.open)return '<div class="lpRoom">'+head+lpEditor()+'</div>';
  if(vinylPreview)return '<div class="lpRoom">'+head+importer+'</div>';
- return `<div class="lpRoom">${head}${privateVinylPreview&&owned?detailCounts(rows):''}${hero}${stats}${owned?quotePanel(rows):""}${owned&&!sampleRoom?detailPicker():''}
- <div class="lpHead"><div class="lpActions">${owned&&!privateVinylPreview?`<button onclick="openScan()" ${matches.length?'':'disabled'}>Auto fill details</button>`:''}<button onclick="lpEdit()">${owned?'+ Add album':'+ Add wish'}</button><button class="lpSoft" aria-pressed="${shelf.copies}" onclick="shelfSet('copies',!shelf.copies)">Duplicates (${dupes})</button></div>
+ return `<div class="lpRoom">${head}${privateVinylPreview&&owned?detailCounts(rows):''}${hero}${stats}${owned?quotePanel(rows):""}${owned&&(!sampleRoom||privateVinylPreview)?shelf68(rows):''}${owned&&!sampleRoom?detailPicker():''}
+ <div class="lpHead"><div class="lpActions">${owned&&!privateVinylPreview?`<button class="lpSoft" onclick="openScan()" ${matches.length?'':'disabled'}>Auto fill details</button>`:''}<button onclick="lpEdit()">${owned?'+ Add album':'+ Add wish'}</button><button class="lpSoft" aria-pressed="${shelf.copies}" onclick="shelfSet('copies',!shelf.copies)">Duplicates (${dupes})</button></div>
  <div class="lpActions">${tabLP('view','grid','Grid')}${tabLP('view','list','List')}</div></div>
  ${filters}
  <div class="lpHead">${owned&&matches.some(t=>!genresLP(t.r).length)?`<button class="lpSoft" onclick="shelfSet('tag',true)">Assign genres</button>`:''}<small role="status">${matches.length} of ${rows.length} ${owned?'records':'wishes'}${shelf.copies?' · Same artist and title, including different pressings':''}</small>
@@ -728,7 +911,7 @@ async function copyReport(){let t=$('report').textContent;try{await navigator.cl
 
 if(location.protocol==='https:'){checkUpdate();setInterval(checkUpdate,300000);document.addEventListener('visibilitychange',()=>{if(!document.hidden)checkUpdate()})}
 </script><script type="module">
-if(location.protocol==='file:'){$('syncstate').textContent='Local preview · Sign-in is available on the hosted dashboard only.';$('view').insertAdjacentHTML('beforeend','<section><h2>Collection value preview</h2><p>View your private snapshot and albums offline. No sign in required.</p><label>Choose private value JSON<input type="file" accept=".json" onchange="readQuote(this,true)"></label></section><section><h2>Private vinyl preview</h2><p>Open your collection here without signing in. No uploads or changes to your live records.</p><label>Choose private CSV<input type="file" accept=".csv,text/csv" onchange="loadVinylDetails(this)"></label></section><section><h2>Vinyl Library · Auto fill 6.6.0</h2><p>Try a sample collection offline. Your own records stay separate.</p><button onclick="sampleVinyl()">Preview Vinyl Library</button></section>');}
+if(location.protocol==='file:'){$('syncstate').textContent='Local preview · Sign-in is available on the hosted dashboard only.';$('view').insertAdjacentHTML('beforeend','<section><h2>Album cover preview</h2><p>Choose PRIVATE-Cover-Guide-6.8.json. No sign in needed. Searches start only when you choose a check.</p><label>Choose private cover guide<input type="file" accept=".json" onchange="load67(this,true)"></label></section><section><h2>Collection value preview</h2><p>View your private snapshot and albums offline. No sign in required.</p><label>Choose private value JSON<input type="file" accept=".json" onchange="readQuote(this,true)"></label></section><section><h2>Private vinyl preview</h2><p>Open your collection here without signing in. No uploads or changes to your live records.</p><label>Choose private CSV<input type="file" accept=".csv,text/csv" onchange="loadVinylDetails(this)"></label></section><section><h2>Vinyl Library · Auto fill 6.8.0</h2><p>Try a sample collection offline. Your own records stay separate.</p><button onclick="sampleVinyl()">Preview Vinyl Library</button></section>');}
 else if(!project.endsWith('-2027-dashboard')){$('syncstate').textContent='Open the original hosted dashboard address to connect.';}
 else (async()=>{try{
 const {initializeApp}=await import("https://www.gstatic.com/firebasejs/13.5.0/firebase-app.js");
@@ -746,12 +929,12 @@ function apply(r){endScan();shelf.open=false;shelf.editing=null;shelf.tag=false;
 async function flush(){if(!ref||blocked||busy||!pending)return;busy=true;const target=ref,session=epoch,expected=rev,snapshot=clone(data);try{const result=await runTransaction(db,async tx=>{const d=await tx.get(target),r=d.exists()?d.data():null;if((r?.rev??null)!==expected)return {conflict:r};const next={state:snapshot,rev:(expected??0)+1,updated:Date.now()};tx.set(target,next);return {next};});if(session!==epoch)return;if(result.conflict){showConflict(result.conflict);return;}rev=result.next.rev;base=snapshot;remember();pending=!equal(data,snapshot);msg('Synced · '+new Date(result.next.updated).toLocaleString());$('retry').hidden=true;}catch(e){if(session===epoch){msg('Not synced. Local records retained. '+e.message);$('retry').hidden=false;}}finally{if(session===epoch){busy=false;if(pending&&!blocked&&$('retry').hidden)flush();}}}
 window.cloudSave=()=>{if(!ref){msg('Saved locally. Sign in to sync.');return;}pending=true;if(blocked){msg('Local changes retained. Resolve cloud conflict to sync.');return;}msg('Saving to cloud…');flush();};
 $('login').disabled=false;$('login').onclick=async()=>{try{await signInWithPopup(auth,provider)}catch(e){msg('Sign-in failed: '+e.message)}};
-function clearPrivate(){endScan();window.lifeAuthorized=false;shelf=freshShelf();window.privateSession=(window.privateSession||0)+1;data={books:[],movies:[],steps:[],learning:{},lessons:[],light:false};for(const k of [key,key+'-cloud'])localStorage.removeItem(k);vinylPreview=null;lifeEdit=null;lifeHide=false;edit=null;adding=false;learnOpen=false;draftDirty=false;libraryQuery=movieQuery=vinylFilter='';tab='Home';$('status').textContent='';$('lastSync').textContent='No confirmed cloud sync this session.';render();}
+function clearPrivate(){endScan();reset68();window.lifeAuthorized=false;shelf=freshShelf();window.privateSession=(window.privateSession||0)+1;data={books:[],movies:[],steps:[],learning:{},lessons:[],light:false};for(const k of [key,key+'-cloud'])localStorage.removeItem(k);vinylPreview=null;lifeEdit=null;lifeHide=false;edit=null;adding=false;learnOpen=false;draftDirty=false;libraryQuery=movieQuery=vinylFilter='';tab='Home';$('status').textContent='';$('lastSync').textContent='No confirmed cloud sync this session.';render();}
 $('logout').onclick=async()=>{if(pending||busy||blocked){alert('Wait for confirmed cloud sync or resolve the conflict before signing out.');return;}if((draftDirty||vinylPreview)&&!confirm('Discard unsaved form edits or pending import and sign out?'))return;try{await signOut(auth);clearPrivate();msg('Signed out. Local dashboard records cleared.');}catch(e){msg('Sign-out or cache cleanup failed: '+e.message);}};
 $('retry').onclick=()=>{if(ref&&rev===null&&base===null){location.reload();return;}flush();};
 $('reloadcloud').onclick=()=>{if(!remote||!confirm('Replace local records with cloud records? Export a backup first.'))return;pending=false;blocked=false;apply(remote);$('reloadcloud').hidden=$('mergecloud').hidden=true;};
 $('mergecloud').onclick=()=>{if(!remote||!confirm('Merge records? Identical books and movies are deduplicated. For conflicting steps dates and learning months, this device wins.'))return;const a=clone(remote.state),b=clone(data);for(const k of ['books','movies'])for(const r of b[k])if(!a[k].some(x=>equal(x,r)))a[k].push(r);a.steps=[...new Map([...a.steps,...b.steps].map(r=>[r.date,r])).values()];a.learning={...a.learning,...b.learning};a.lessons=[...new Set([...a.lessons,...b.lessons])];a.pdu=[...new Map([...(a.pdu||[]),...(b.pdu||[])].map(r=>[r.id,r])).values()];a.elite={...a.elite,...b.elite};for(const k of ['gratitude','habits','reflections'])a.elite[k]={...remote.state.elite?.[k],...b.elite?.[k]};for(const k of ['faith','journal','vinyl','wishlist','rewards'])a.elite[k]=[...new Map([...(remote.state.elite?.[k]||[]),...(b.elite?.[k]||[])].map(r=>[r.id,r])).values()];a.light=b.light;rev=remote.rev;base=clone(remote.state);data=a;local();blocked=false;pending=true;$('reloadcloud').hidden=$('mergecloud').hidden=true;edit=null;adding=false;learnOpen=false;render();flush();};
-onAuthStateChanged(auth,async user=>{endScan();window.lifeAuthorized=false;shelf=freshShelf();window.privateSession=(window.privateSession||0)+1;vinylPreview=null;tab='Home';edit=lifeEdit=null;adding=learnOpen=draftDirty=false;libraryQuery=movieQuery=vinylFilter='';$('status').textContent='';$('lastSync').textContent='No confirmed cloud sync this session.';render();const session=++epoch;unsub?.();ref=null;rev=null;base=null;busy=pending=blocked=false;remote=null;$('reloadcloud').hidden=$('mergecloud').hidden=$('retry').hidden=true;$('login').hidden=!!user;$('logout').hidden=!user;if(!user){if(hadSession){try{clearPrivate()}catch(e){msg("Local cleanup failed: "+e.message);return;}}render();msg("Signed out · Sign in to access records");return;}hadSession=true;msg('Checking cloud records…');const target=doc(db,'users',user.uid,'dashboard','2027');try{const snap=await getDocFromServer(target);if(session!==epoch)return;ref=target;data={books:[],movies:[],steps:[],learning:{},lessons:[],light:false};let cached=null;try{cached=JSON.parse(localStorage.getItem(key+"-cloud"));if(cached?.uid===user.uid){const own=JSON.parse(localStorage.getItem(key));if(own)data=own}}catch(e){}
+onAuthStateChanged(auth,async user=>{endScan();reset68();window.lifeAuthorized=false;shelf=freshShelf();window.privateSession=(window.privateSession||0)+1;vinylPreview=null;tab='Home';edit=lifeEdit=null;adding=learnOpen=draftDirty=false;libraryQuery=movieQuery=vinylFilter='';$('status').textContent='';$('lastSync').textContent='No confirmed cloud sync this session.';render();const session=++epoch;unsub?.();ref=null;rev=null;base=null;busy=pending=blocked=false;remote=null;$('reloadcloud').hidden=$('mergecloud').hidden=$('retry').hidden=true;$('login').hidden=!!user;$('logout').hidden=!user;if(!user){if(hadSession){try{clearPrivate()}catch(e){msg("Local cleanup failed: "+e.message);return;}}render();msg("Signed out · Sign in to access records");return;}hadSession=true;msg('Checking cloud records…');const target=doc(db,'users',user.uid,'dashboard','2027');try{const snap=await getDocFromServer(target);if(session!==epoch)return;ref=target;data={books:[],movies:[],steps:[],learning:{},lessons:[],light:false};let cached=null;try{cached=JSON.parse(localStorage.getItem(key+"-cloud"));if(cached?.uid===user.uid){const own=JSON.parse(localStorage.getItem(key));if(own)data=own}}catch(e){}
 window.lifeAuthorized=true;window.privateSession=(window.privateSession||0)+1;if(snap.exists()){const r=snap.data();if(equal(data,r.state)||!has(data)||(cached?.uid===user.uid&&equal(data,cached.state)))apply(r);else {showConflict(r);render();}}else{render();msg("Signed in · No cloud records found. Check your account before setup.");}unsub=onSnapshot(target,{includeMetadataChanges:true},snap=>{if(session!==epoch||snap.metadata.fromCache||snap.metadata.hasPendingWrites||!snap.exists()||busy)return;const r=snap.data();if(r.rev===rev)return;if(blocked||pending||(tab==='Vinyl'&&(shelf.open||shelf.tag||vinylPreview||lpScan))||(['Faith','Vinyl','Rewards','Journal'].includes(tab)&&$('view').contains(document.activeElement))||adding||learnOpen||edit!==null||tab==='Growth'&&$('view').contains(document.activeElement)||tab==='PMP'&&$('pduform')?.contains(document.activeElement)){showConflict(r);return;}apply(r);},e=>msg('Cloud listener error: '+e.message));}catch(e){msg('Cloud access failed: '+e.message);$('retry').hidden=false;}});
 window.addEventListener('online',()=>{if(pending)flush();});window.addEventListener('offline',()=>msg('Offline · changes remain on this device until synchronized'));
  }catch(error){$('syncstate').textContent='Unable to connect. Check your connection and refresh.';console.error(error)}})();
