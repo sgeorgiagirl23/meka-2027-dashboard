@@ -1,6 +1,6 @@
 import {encode,validate,pack,unpack,readManifest,makeManifest,makeChunk,manifestPath,chunkPath} from './production-model.mjs';
 import {sameData,sha103} from './migration.mjs';
-import {initGoogle104,clearGoogle104} from './google104.mjs';
+import {initGoogle104,clearGoogle104,activateGoogle104} from './google104.mjs?v=10.10.5.7';
 const $=id=>document.getElementById(id),text=(id,msg)=>{$(id).textContent=msg},ui=window.fullUI104;
 const hosted=location.origin==='https://sgeorgiagirl23.github.io'&&location.pathname.startsWith('/meka-2027-dashboard/'),review=location.origin==='http://localhost:8769';
 const project='meka-2027-dashboard',config={apiKey:'AIzaSyCyQ413K7W6zCMLz_0HYQv2Qeyvs4NtdXk',authDomain:project+'.firebaseapp.com',projectId:project,storageBucket:project+'.firebasestorage.app',messagingSenderId:'726753248269',appId:'1:726753248269:web:5aabdd89ea59d8056bc144'};
@@ -28,7 +28,7 @@ async function readPayload(c,m){
  for(let i=0;i<hs.length;i+=8){await Promise.all(hs.slice(i,i+8).map(async h=>{const s=await fs.getDocFromServer(cr(c,h));if(!s.exists())throw Error('Missing private chunk. No records loaded.');docs.set(h,s.data())}));if(!current(c))throw Error('Account changed.')}
  return unpack(m,h=>docs.get(h))
 }
-function apply(m,p){const x=validate(p),original=structuredClone(x.data);ui.apply(x);if(!sameData(ui.capture().data,original)){ui.clear();loaded=false;throw Error("Interface preservation check failed. Original cloud records remain unchanged.");}rev=m.revision;source={sourceRevision:m.sourceRevision,sourceHash:m.sourceHash};base=capture();loaded=true;}
+function apply(m,p){const x=validate(p),original=structuredClone(x.data);ui.apply(x);if(!sameData(ui.capture().data,original)){ui.clear();loaded=false;throw Error("Interface preservation check failed. Original cloud records remain unchanged.");}rev=m.revision;source={sourceRevision:m.sourceRevision,sourceHash:m.sourceHash};base=capture();loaded=true;activateGoogle104({uid:user.uid,email:user.providerData.find(p=>p.providerId==='google.com')?.email||user.email});}
 async function load(){
  if(!owner()||busy||reading)return;
  if(loaded&&(dirty()||ui.editing())&&!confirm('Discard unsaved working-copy changes and reload verified cloud records? Export a private backup first if needed.'))return;
